@@ -1,0 +1,61 @@
+{
+ "signal_hash": "0x2085e8dc9ec97ed4b9d190f7d43158fb6c519e9394846757f256d6b4f33888a9",
+ "kind": "direct_result",
+ "signal": {
+  "id": "cb2644e7-b00a-457b-8e53-399ff603c08f",
+  "signal_hash": "0x2085e8dc9ec97ed4b9d190f7d43158fb6c519e9394846757f256d6b4f33888a9",
+  "kind": "direct_result",
+  "wallet_address": "0xd2a44aae0251330302fcd8f47fd071de86bbeae0",
+  "miner_slug": "ocm-blockchain-stats",
+  "subnet_id": "3626",
+  "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+  "result_id": "0128db36-b1e5-43c6-a4ce-851a276330db",
+  "created_at": "2026-12-02T17:34:00.039941Z"
+ },
+ "payload": {
+  "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+  "miner_slug": "ocm-blockchain-stats",
+  "subnet_id": "3626",
+  "wallet_address": "0xd2a44aae0251330302fcd8f47fd071de86bbeae0",
+  "request": "[intent] ONCHAIN_METRIC_VERIFY_GENERAL → {\"address\":\"0x00000000219ab540356cBB839Cbe05303d7705Fa\",\"block\":26543942,\"chain\":\"ethereum\",\"metric\":\"balance\"}",
+  "response": "<!DOCTYPE html>\n<html>\n<head>\n    \n    <title>Bitcoin Stats</title>\n    \n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/overrides.min.css?1793726666\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/css/blockchain.css?1793726666\">\n\n    <script src=\"https://blockchain.info/Resources/js/jquery.min.js?1793726666\" type=\"text/javascript\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/bootstrap.min.js?1793726666\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/shared.min.js?1793726666\"></script>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">\n    <script src=\"https://blockchain.info/Resources/analytics.js?1793726666\"></script>\n\n    <script type=\"text/javascript\" src=\"https://blockchain.info/charts/assets/language.js?1793726666\"></script>\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/charts/assets/charts.css?1793726666\">\n\n    <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://blockchain.info/stats\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/id/stats\" hreflang=\"id\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ms/stats\" hreflang=\"ms\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/da/stats\" hreflang=\"da\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/de/stats\" hreflang=\"de\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/en/stats\" hreflang=\"en\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/es/stats\" hreflang=\"es\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fr/stats\" hreflang=\"fr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/it/stats\" hreflang=\"it\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/hu/stats\" hreflang=\"hu\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/nl/stats\" hreflang=\"nl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/no/stats\" hreflang=\"no\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pl/stats\" hreflang=\"pl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pt/stats\" hreflang=\"pt\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ro/stats\" hreflang=\"ro\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sl/stats\" hreflang=\"sl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fi/stats\" hreflang=\"fi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sv/stats\" hreflang=\"sv\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/vi/stats\" hreflang=\"vi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/tr/stats\" hreflang=\"tr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/el/stats\" hreflang=\"el\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ru/stats\" hreflang=\"ru\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/bg/stats\" hreflang=\"bg\">\n    <link rel=\"alternate\" href=\"https://bl",
+  "timestamp": "2026-12-02T17:33:46.453576153Z",
+  "_parallax_note": "response truncated to its first 3000 of 20831 characters for the fixture"
+ },
+ "result": {
+  "id": "0128db36-b1e5-43c6-a4ce-851a276330db",
+  "type": "direct",
+  "source": "user",
+  "status": "success",
+  "created_at": "2026-12-02T17:34:00.036873Z",
+  "signal_hash": "0x2085e8dc9ec97ed4b9d190f7d43158fb6c519e9394846757f256d6b4f33888a9",
+  "routing_mode": "auto",
+  "question": {
+   "hash": "cbe016079ae581796d3fbc3feca00ec764f40789bc1ee230c90472e8eb00925a",
+   "text": "[intent] ONCHAIN_METRIC_VERIFY_GENERAL → {\"address\":\"0x00000000219ab540356cBB839Cbe05303d7705Fa\",\"block\":26543942,\"chain\":\"ethereum\",\"metric\":\"balance\"}",
+   "category": "",
+   "interest_score": 0,
+   "affected_pct": 0,
+   "audience_pct": 0,
+   "source_url": ""
+  },
+  "routing": {
+   "subnet_id": "3626",
+   "subnet_name": "Blockchain.info Metrics",
+   "miner_slug": "ocm-blockchain-stats",
+   "reasoning": "Intent: miner ocm-blockchain-stats given by the caller\nMiner: The user is asking for on-chain metrics, specifically the balance of a given address at a specific block on the Ethereum chain. The ONCHAIN_METRIC_VERIFY_GENERAL intent is matched. The Blockchain.info Metrics miner has an endpoint '/query' that serves this intent. The 'format' parameter requires a JSON string containing the query details, which are provided in the <PARAMS> section. All required fields (address, block, chain, metric) are present in the provided parameters and are correctly formatted within the JSON string for the 'format' parameter.",
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL"
+  },
+  "execution": {
+   "result": "<!DOCTYPE html>\n<html>\n<head>\n    \n    <title>Bitcoin Stats</title>\n    \n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/overrides.min.css?1793726666\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/css/blockchain.css?1793726666\">\n\n    <script src=\"https://blockchain.info/Resources/js/jquery.min.js?1793726666\" type=\"text/javascript\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/bootstrap.min.js?1793726666\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/shared.min.js?1793726666\"></script>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">\n    <script src=\"https://blockchain.info/Resources/analytics.js?1793726666\"></script>\n\n    <script type=\"text/javascript\" src=\"https://blockchain.info/charts/assets/language.js?1793726666\"></script>\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/charts/assets/charts.css?1793726666\">\n\n    <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://blockchain.info/stats\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/id/stats\" hreflang=\"id\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ms/stats\" hreflang=\"ms\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/da/stats\" hreflang=\"da\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/de/stats\" hreflang=\"de\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/en/stats\" hreflang=\"en\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/es/stats\" hreflang=\"es\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fr/stats\" hreflang=\"fr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/it/stats\" hreflang=\"it\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/hu/stats\" hreflang=\"hu\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/nl/stats\" hreflang=\"nl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/no/stats\" hreflang=\"no\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pl/stats\" hreflang=\"pl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pt/stats\" hreflang=\"pt\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ro/stats\" hreflang=\"ro\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sl/stats\" hreflang=\"sl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fi/stats\" hreflang=\"fi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sv/stats\" hreflang=\"sv\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/vi/stats\" hreflang=\"vi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/tr/stats\" hreflang=\"tr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/el/stats\" hreflang=\"el\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ru/stats\" hreflang=\"ru\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/bg/stats\" hreflang=\"bg\">\n    <link rel=\"alternate\" href=\"https://bl…[truncated 20831]",
+   "cost_usd": 0.01,
+   "duration_ms": 832,
+   "timestamp": "2026-12-02T17:33:46.453576153Z"
+  }
+ },
+ "verification": {
+  "algorithm": "keccak256",
+  "commitment": "payload",
+  "verified": true
+ }
+}

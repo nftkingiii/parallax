@@ -1,0 +1,930 @@
+[
+ {
+  "intent": "GAS_PRICE_GENERAL",
+  "params": {
+   "chain": "ethereum"
+  },
+  "minerId": "6194",
+  "result": {
+   "chain": "ethereum",
+   "gas_price_gwei": 0.168202907,
+   "transfer_fee_usd": null,
+   "as_of": "2026-12-02T17:32:35.000Z"
+  },
+  "costUsd": 0.01,
+  "receiptHash": "0x85b7d3ddb66f992b0f3b784a4352994a80484a93c694b6a62227253db6227f0c",
+  "signalHash": "0x529c9499177c638717680b1d69e415d7661558450e0875a90f601a4c3c1146cf",
+  "rail": "escrow"
+ },
+ {
+  "intent": "GAS_PRICE_GENERAL",
+  "params": {
+   "chain": "base"
+  },
+  "minerId": "4756",
+  "result": {
+   "chain": "ethereum",
+   "gas_price_gwei": null,
+   "transfer_fee_usd": null,
+   "as_of": null
+  },
+  "costUsd": 0.01,
+  "receiptHash": "0x2ed26ef02257e440bb4e07cc2ee287121339cf6b470fd44463f6ea15dbe91633",
+  "signalHash": "0x3bec68f26a952689a24e1a4a8dfcc75b0cb1eeaf8d8774eca95ce8b548b2e04c",
+  "rail": "escrow"
+ },
+ {
+  "intent": "GAS_PRICE_GENERAL",
+  "params": {
+   "chain": "base"
+  },
+  "minerId": "6194",
+  "result": {
+   "chain": "base",
+   "gas_price_gwei": 0.006,
+   "transfer_fee_usd": null,
+   "as_of": "2026-12-02T17:33:19.000Z"
+  },
+  "costUsd": 0.01,
+  "receiptHash": "0x62dceaa0648e09448aee8c9a578be9b7b60491b1acb1030e40e0dd4b8ef56298",
+  "signalHash": "0x275e074cc5207ba3a8242ab937ab0568614eb24f4a85eed9eaa40ffb7c0bf1ab",
+  "rail": "escrow"
+ },
+ {
+  "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  "params": {
+   "token": "USDC on Ethereum (0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48)"
+  },
+  "minerId": "4865",
+  "result": {
+   "assets": [
+    {
+     "asset": "FBTC",
+     "chain": "arbitrum",
+     "comparable": false,
+     "feed": "0xfb010c715Ff2B85DB9c896f0C030bF9329638905",
+     "heartbeat_seconds": 86400,
+     "name": "FBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "iBTC",
+     "chain": "arbitrum",
+     "comparable": true,
+     "feed": "0x0543Bb6b5A57E3e7569237b67321eAB773e41401",
+     "heartbeat_seconds": 86400,
+     "name": "iBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "AAVE.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0x14C4c668E34c09E1FBA823aD5DB47F60aeBDD4F7",
+     "heartbeat_seconds": 86400,
+     "name": "AAVE.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "DAI.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0x976D7fAc81A49FA71EF20694a3C56B9eFB93c30B",
+     "heartbeat_seconds": 86400,
+     "name": "DAI.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "LINK.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0x943cEF1B112Ca9FD7EDaDC9A46477d3812a382b6",
+     "heartbeat_seconds": 86400,
+     "name": "LINK.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "BTC.b",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0xaaac35A8E89aB5708B7310aBEe44796e09A9e104",
+     "heartbeat_seconds": 86400,
+     "name": "Lombard BTC.b Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "USDC.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0x63769951E4cfDbDC653dD9BBde63D2Ce0746e5F2",
+     "heartbeat_seconds": 86400,
+     "name": "USDC.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "USDT.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0x94D8c2548018C27F1aa078A23C4158206bE1CC72",
+     "heartbeat_seconds": 86400,
+     "name": "USDT.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "WBTC.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0xebEfEAA58636DF9B20a4fAd78Fad8759e6A20e87",
+     "heartbeat_seconds": 86400,
+     "name": "WBTC.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "WETH.e",
+     "chain": "avalanche",
+     "comparable": true,
+     "feed": "0xDDaf9290D057BfA12d7576e6dADC109421F31948",
+     "heartbeat_seconds": 86400,
+     "name": "WETH.e Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "cbBTC",
+     "chain": "base",
+     "comparable": true,
+     "feed": "0x0F8E057D1D7b282EF968D26E9cB432617dF52519",
+     "heartbeat_seconds": 86400,
+     "name": "cbBTC Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "FRNT",
+     "chain": "base",
+     "comparable": true,
+     "feed": "0xB93901c344325f89630C56458eD1dD27a76a2FCd",
+     "heartbeat_seconds": 86400,
+     "name": "FRNT Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "GLDY",
+     "chain": "base",
+     "comparable": true,
+     "feed": "0xf488FA1B4Ac8210bf0b2d212176ca28c48F86708",
+     "heartbeat_seconds": 86400,
+     "name": "GLDY Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "iBTC",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0x7FCED5198e43ec93Ef2179DFC70a8dcf494DcB80",
+     "heartbeat_seconds": 86400,
+     "name": "iBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "USDO",
+     "chain": "base",
+     "comparable": true,
+     "feed": "0x5218Ebeb96bD2bAFe21F9b143f5672552629ba79",
+     "heartbeat_seconds": 86400,
+     "name": "USDO Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "enzoBTC",
+     "chain": "bsc",
+     "comparable": true,
+     "feed": "0xEC5BF47f443d92b1BedF9058A472d91461e4F9b3",
+     "heartbeat_seconds": 86400,
+     "name": "enzoBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "SolvBTC",
+     "chain": "bsc",
+     "comparable": false,
+     "feed": "0x81ca991cEf14e7bFB3fa8cc70303a2DEaEb09A42",
+     "heartbeat_seconds": 86400,
+     "name": "Solv Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "SolvBTC",
+     "chain": "bsc",
+     "comparable": false,
+     "feed": "0x657b128a4936542A48a40C320BFfa3F44043583a",
+     "heartbeat_seconds": 86400,
+     "name": "SolvBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "U (United Stables)",
+     "chain": "bsc",
+     "comparable": true,
+     "feed": "0xFa8e834DD2200923C706e6438d9030dB029B0c18",
+     "heartbeat_seconds": 86400,
+     "name": "United Stables U Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "USDu",
+     "chain": "bsc",
+     "comparable": true,
+     "feed": "0x2577638066F86C235E2c93bcdE24D5BC849f337E",
+     "heartbeat_seconds": 86400,
+     "name": "USDu Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "BGBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xADcc914F882965Ef1B2f1043522b3B81ED081491",
+     "heartbeat_seconds": 86400,
+     "name": "BGBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "C1USD",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xAFa801e508613be7CA88D2d0fDB3F84f4c1B0384",
+     "heartbeat_seconds": 86400,
+     "name": "C1USD Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "cbBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xcBe87Dc0Cf9d807848a3E703B01A90B28eCFb2a7",
+     "heartbeat_seconds": 86400,
+     "name": "cbBTC Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "eETH",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xC8cd82067eA907EA4af81b625d2bB653E21b5156",
+     "heartbeat_seconds": 86400,
+     "name": "eETH Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "FBTC",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0x75A0d3264a949C2C920d7F25Df174af1FaF73399",
+     "heartbeat_seconds": 86400,
+     "name": "FBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "HBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0x0A8cD0115B1EE87EbA5b8E06A9a15ED93e230f7a",
+     "heartbeat_seconds": 259200,
+     "name": "HBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "KAG",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0x3F0543aA057BcAeA152Fe9462Cb3ffaB305a6F8D",
+     "heartbeat_seconds": 86400,
+     "name": "KAG Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "KAU",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xaB5Dd7DD7669072a1Ef27c0ba241120A27A1aeC3",
+     "heartbeat_seconds": 86400,
+     "name": "KAU Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "LBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0x70c158c7731Da2C14BC84aEBa39A4FF703DDc7d2",
+     "heartbeat_seconds": 86400,
+     "name": "Lombard Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "SolvBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xda9258AFc797Cd64d1b6FC651051224cdAB1B25E",
+     "heartbeat_seconds": 86400,
+     "name": "SolvBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "stETH",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xAd410E655C0fE4741F573152592eeb766e686CE7",
+     "heartbeat_seconds": 21600,
+     "name": "stETH Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "swETH",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0x60cbE8D88EF519cF3C62414D76f50818D211fea1",
+     "heartbeat_seconds": 86400,
+     "name": "Swell ETH Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "rswETH",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0x0c89c488e763AC2d69cB058CCAC7A8B283EE3DbA",
+     "heartbeat_seconds": 86400,
+     "name": "Swell Restaked ETH Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "TUSD",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xBE456fd14720C3aCCc30A2013Bffd782c9Cb75D5",
+     "heartbeat_seconds": 86400,
+     "name": "TUSD Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "uniBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xc590D9fb8eE78a0909dFF341ccf717000b7b7fF2",
+     "heartbeat_seconds": 86400,
+     "name": "uniBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "WBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0xa81FE04086865e63E12dD3776978E49DEEa2ea4e",
+     "heartbeat_seconds": 86400,
+     "name": "WBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "xSolvBTC",
+     "chain": "ethereum",
+     "comparable": true,
+     "feed": "0x461790bDAF5aeD3df6a88cB97Dec42DD0EFA73c0",
+     "heartbeat_seconds": 86400,
+     "name": "xSolvBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "USDx (Axis)",
+     "chain": "plasma",
+     "comparable": true,
+     "feed": "0x513952573a6d54140B21bbBe9edE7088340F9d8B",
+     "heartbeat_seconds": 86400,
+     "name": "Axis USDx Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "bC3M",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x648E0fF6A36D58F6FCE5927cB77601b73cAdc2Af",
+     "heartbeat_seconds": 86400,
+     "name": "bC3M Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "bCSPX",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x55e75d35c44A9EE1A5b05416640965EbcA4a8D33",
+     "heartbeat_seconds": 86400,
+     "name": "bCSPX Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "bIB01",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0xad4395fc414Fc1575A7a38C20B0Bfdbdb09ee41A",
+     "heartbeat_seconds": 86400,
+     "name": "bIB01 Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "bIBTA",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x4517002fCD31062Ea38680dF9Ee37f29528C2707",
+     "heartbeat_seconds": 86400,
+     "name": "bIBTA Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "bNVDA",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x0fB2beD999da86Cb1Fdd97E746600A96141EeA09",
+     "heartbeat_seconds": 86400,
+     "name": "bNVDA Reserves / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": true
+    },
+    {
+     "asset": "AoABT",
+     "chain": "arbitrum",
+     "comparable": false,
+     "feed": "0x496DC5AAbf2f118D78816B7358e69dC784D3De65",
+     "heartbeat_seconds": 86400,
+     "name": "AoABT Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "dlcBTC",
+     "chain": "arbitrum",
+     "comparable": false,
+     "feed": "0x47A2fBEb46553F01E7133686Fb1b5349d4823a0C",
+     "heartbeat_seconds": 86400,
+     "name": "dlcBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "RYT",
+     "chain": "arbitrum",
+     "comparable": false,
+     "feed": "0xb966F82183E41208f594586BBF04bb6163571C48",
+     "heartbeat_seconds": 86400,
+     "name": "RYT Arbitrum / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "EmCH",
+     "chain": "avalanche",
+     "comparable": false,
+     "feed": "0x0d2807dc7FA52d3B38be564B64a2b37753C49AdD",
+     "heartbeat_seconds": 86400,
+     "name": "EmCH Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "Re",
+     "chain": "avalanche",
+     "comparable": false,
+     "feed": "0xc79a363a3f849d8b3F6A1932f748eA9d4fB2f607",
+     "heartbeat_seconds": 86400,
+     "name": "Re Offchain Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ARK_21Shares_BTC_ETF",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0xB366E8Efb9661323ff477CedF70f55F897D6cFeA",
+     "heartbeat_seconds": 86400,
+     "name": "ARKB Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ARSx",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0x4F2fe331C8EB0fb8A84A4d893C87Cf28A36Ab093",
+     "heartbeat_seconds": 86400,
+     "name": "ARSx Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "USPC",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0xE1F1011D0043392174bF95F0725130E870AbACaa",
+     "heartbeat_seconds": 86400,
+     "name": "Coinshift USPC Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "dlcBTC",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0x30A76F4E688Cf52f4A06D7AAd987A7037f3Ae6f7",
+     "heartbeat_seconds": 86400,
+     "name": "dlcBTC Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "Tenbin Aggregated Off-Chain Reserves",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0x7b1C8C60c05913aF3Aa21BaE3B32A02Ab4f39Bd3",
+     "heartbeat_seconds": 86400,
+     "name": "Tenbin Aggregated Off-Chain Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "21Shares_Ethereum_ETF",
+     "chain": "base",
+     "comparable": false,
+     "feed": "0x0b68ac37a1668DAaab1882543368E076C38C40e9",
+     "heartbeat_seconds": 86400,
+     "name": "TETH Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ION",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0x016E9B9FEF398Da65eF33346cD2E3d717185A8B2",
+     "heartbeat_seconds": 86400,
+     "name": "ION Digital Total Reserve Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "NXMTY",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0xCc72039A141c6e34a779eF93AEF5eB4C82A893c7",
+     "heartbeat_seconds": 86400,
+     "name": "Nexus wETH Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "USDW",
+     "chain": "ethereum",
+     "comparable": false,
+     "feed": "0xe2c4E28D938aA42A5c5EDD5193f7BD2a972Bf7Bf",
+     "heartbeat_seconds": 43200,
+     "name": "USDW Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "rwaUSD",
+     "chain": "ink",
+     "comparable": false,
+     "feed": "0x4fB590Ab28D9aD7603775c8a85d2f18b796a6583",
+     "heartbeat_seconds": 86400,
+     "name": "Multipli rwaUSD Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ARB",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x9651C988e590E571b28561c05aF5598d3e73cA31",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Arbitrum ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "AVAX",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0xa9d0B1F1D7b5C4129b27EcE9a4562B32dB33343C",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Avalanche ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "BTC",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x640349aa5A2A37ad628F9c934Dd78A3Dd45F7933",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Bitcoin ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "BTC",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x6C7f319E76456749Ee291EdB8bD0027e5E5d3298",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Bitcoin Prime ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ETH",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x8Ef4207CBC405085B6740fc931114cAFCD1d9158",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Chainlink ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "LTC",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x1e40d659b382B7e3504F6b218267eb7405F4AaA7",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Litecoin ETP Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "POL",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x4C92f5b4f8AE43D5DB11f4b87e6D9156e064F4F0",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Polygon ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ADA",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0xaC6eCc82b5c30Cc6EC9FE97B0627B29863a36fcf",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Staked Cardano ETP Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "ETH",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x675aF77D9266BF28042b0965C11e223153C51aFd",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Staked Ethereum ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "DOT",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x8d8bEC17703Ac4BbdB42d3e4741C933a0d9a7331",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Staked Polkadot ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "SOL",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0x895eAD698bc4C34ad2863a20932f0d5E7896F11c",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Staked Solana ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "XLM",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0xebE1590Be4700994b9b373c860BabeA57b681296",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune Stellar ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "XRP",
+     "chain": "optimism",
+     "comparable": false,
+     "feed": "0xa29660E9B69da3399141cBDDFb819451b1d530Ae",
+     "heartbeat_seconds": 86400,
+     "name": "Virtune XRP ETP / Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "CGT",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x4e9fc7480c16F3FE5d956C0759eE6b4808d1F5D7",
+     "heartbeat_seconds": 86400,
+     "name": "CGT Proof of Reserves (ETH)",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "COPW",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x1d22c334621364F16f050076eE15Acd5eb8225Ce",
+     "heartbeat_seconds": 86400,
+     "name": "COPW Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    },
+    {
+     "asset": "RYT",
+     "chain": "polygon",
+     "comparable": false,
+     "feed": "0x6b20c92A1D73A9232383DEcD698Ff559eFa0c31A",
+     "heartbeat_seconds": 86400,
+     "name": "RYT Polygon Proof of Reserves",
+     "source_type": "chainlink_por",
+     "supply_mapped": false
+    }
+   ],
+   "count": 74,
+   "issuer_attested": [
+    {
+     "asset": "USDC",
+     "cadence": "monthly",
+     "issuer": "Circle",
+     "name": "USD Coin",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "polygon",
+      "avalanche",
+      "optimism",
+      "solana"
+     ],
+     "transparency_page": "https://www.circle.com/transparency",
+     "unit": "USD"
+    },
+    {
+     "asset": "USDT",
+     "cadence": "quarterly",
+     "issuer": "Tether",
+     "name": "Tether USD",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "tron",
+      "avalanche",
+      "ethereum",
+      "solana"
+     ],
+     "transparency_page": "https://tether.to/en/transparency/",
+     "unit": "USD"
+    },
+    {
+     "asset": "XAUT",
+     "cadence": "quarterly",
+     "issuer": "Tether (TG Commodities)",
+     "name": "Tether Gold",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "ethereum"
+     ],
+     "transparency_page": "https://gold.tether.to/",
+     "unit": "troy oz"
+    },
+    {
+     "asset": "PAXG",
+     "cadence": "monthly",
+     "issuer": "Paxos",
+     "name": "Pax Gold",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "ethereum"
+     ],
+     "transparency_page": "https://www.paxos.com/paxg-transparency",
+     "unit": "troy oz"
+    },
+    {
+     "asset": "PYUSD",
+     "cadence": "monthly",
+     "issuer": "Paxos (for PayPal)",
+     "name": "PayPal USD",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "ethereum",
+      "arbitrum",
+      "solana"
+     ],
+     "transparency_page": "https://www.paxos.com/pyusd-transparency",
+     "unit": "USD"
+    },
+    {
+     "asset": "USDe",
+     "cadence": "daily",
+     "issuer": "Ethena",
+     "name": "Ethena USDe",
+     "source_type": "issuer_attestation",
+     "supply_chains": [
+      "ethereum"
+     ],
+     "transparency_page": "https://app.ethena.fi/dashboards/transparency",
+     "unit": "USD"
+    }
+   ]
+  },
+  "costUsd": 0.01,
+  "receiptHash": "0xdfebee1213c1a8fc9def7a81a9fb9ba1eea58da9ae7cddef7d8e27a5b8955dac",
+  "signalHash": "0x2896afa0fa90df4b4b64b9c8612c3ef210198fdc091a3132e69b2c929ebc2421",
+  "rail": "escrow"
+ },
+ {
+  "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+  "params": {
+   "address": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+   "block": 26543942,
+   "chain": "ethereum",
+   "metric": "balance"
+  },
+  "minerId": "3626",
+  "result": "<!DOCTYPE html>\n<html>\n<head>\n    \n    <title>Bitcoin Stats</title>\n    \n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/overrides.min.css?1793726666\">\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/Resources/css/blockchain.css?1793726666\">\n\n    <script src=\"https://blockchain.info/Resources/js/jquery.min.js?1793726666\" type=\"text/javascript\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/bootstrap.min.js?1793726666\"></script>\n    <script type=\"text/javascript\" src=\"https://blockchain.info/Resources/js/shared.min.js?1793726666\"></script>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\">\n    <script src=\"https://blockchain.info/Resources/analytics.js?1793726666\"></script>\n\n    <script type=\"text/javascript\" src=\"https://blockchain.info/charts/assets/language.js?1793726666\"></script>\n    <link rel=\"stylesheet\" href=\"https://blockchain.info/charts/assets/charts.css?1793726666\">\n\n    <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://blockchain.info/stats\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/id/stats\" hreflang=\"id\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ms/stats\" hreflang=\"ms\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/da/stats\" hreflang=\"da\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/de/stats\" hreflang=\"de\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/en/stats\" hreflang=\"en\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/es/stats\" hreflang=\"es\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fr/stats\" hreflang=\"fr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/it/stats\" hreflang=\"it\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/hu/stats\" hreflang=\"hu\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/nl/stats\" hreflang=\"nl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/no/stats\" hreflang=\"no\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pl/stats\" hreflang=\"pl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/pt/stats\" hreflang=\"pt\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ro/stats\" hreflang=\"ro\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sl/stats\" hreflang=\"sl\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/fi/stats\" hreflang=\"fi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/sv/stats\" hreflang=\"sv\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/vi/stats\" hreflang=\"vi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/tr/stats\" hreflang=\"tr\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/el/stats\" hreflang=\"el\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ru/stats\" hreflang=\"ru\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/bg/stats\" hreflang=\"bg\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/hi/stats\" hreflang=\"hi\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/th/stats\" hreflang=\"th\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/zh-cn/stats\" hreflang=\"zh-cn\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/zh-tw/stats\" hreflang=\"zh-tw\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ja/stats\" hreflang=\"ja\">\n    <link rel=\"alternate\" href=\"https://blockchain.info/ko/stats\" hreflang=\"ko\">\n    \n\n    \n    <script type=\"text/javascript\" src=\"/charts/assets/charts-common.js?1793726666\"></script>\n    <script type=\"text/javascript\" src=\"/charts/assets/stats.js?1793726666\"></script>\n\n    <link href=\"https://www.blockchain.com/stats\" rel=\"canonical\" />\n    <link rel=\"stylesheet\" href=\"/charts/assets/stats.css?1793726666\">\n\n    <meta name=\"twitter:card\" content=\"summary\" />\n    <meta name=\"twitter:creator\" content=\"@Blockchain\" />\n    <meta name=\"twitter:site\" content=\"@Blockchain\" />\n\n    <meta property=\"og:site_name\" content=\"Blockchain.com\" />\n    <meta property=\"og:rich_attachment\" content=\"true\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:image:type\" content=\"image/png\" />\n    <meta property=\"fb:profile_id\" content=\"360193500679903\" />\n\n    <meta property=\"og:description\" content=\"Find live Bitcoin stats, including market price, mining revenue, number of Bitcoin transactions and more. Explore detailed Bitcoin data today.\" />\n    <meta property=\"og:title\" content=\"Bitcoin currency statistics\" />\n    <meta property=\"og:url\" content=\"https://www.blockchain.com/stats\" />\n\n\n    \n    <meta name=\"description\" content=\"Find live Bitcoin stats, including market price, mining revenue, number of Bitcoin transactions and more. Explore detailed Bitcoin data today. - Blockchain\">\n    \n\n</head>\n<body class=\"charts opaque-nav\" data-explorer=\"https://www.blockchain.com\" data-endpoint=\"https://api.blockchain.info/\" data-lang=\"en\" style=\"padding-bottom: 0px\">\n  <nav role=\"navigation\">\n    <ul class=\"igation\">\n      <li>\n        <a class=\"bc-logo\" href=\"https://www.blockchain.com\">\n          <img src=\"https://blockchain.info/Resources/white-blockchain.svg\" alt=\"Blockchain\" />\n        </a>\n        <button class=\"menu-button\">\n          <span></span>\n        </button>\n        <button class=\"search-button\" type=\"button\"></button>\n      </li>\n      <li class=\"with-children\">\n        <a href=\"https://blockchain.info/wallet\" id=\"wallet-link\">Wallet</a>\n        <ul>\n          <li><a href=\"https://blockchain.info/wallet/#/login\">Login</a></li>\n        </ul>\n      </li>\n      <li class=\"with-children\">\n        <a href=\"https://blockchain.info\">Data</a>\n        <ul>\n          <li><a href=\"https://blockchain.info/charts\">Charts</a></li>\n          <li><a href=\"https://blockchain.info/stats\">Stats</a></li>\n          <li><a href=\"https://blockchain.info/markets\">Markets</a></li>\n        </ul>\n      </li>\n      <li class=\"with-children\">\n        <a href=\"https://blockchain.info/api\">API</a>\n        <ul>\n          <li><a href=\"https://www.blockchain.com/enterprise\">Business</a></li>\n        </ul>\n      </li>\n      <li class=\"with-children\">\n        <a href=\"https://www.blockchain.com/about\">About</a>\n        <ul>\n          <li><a href=\"https://www.blockchain.com/team\">Team</a></li>\n          <li><a href=\"https://www.blockchain.com/careers\">Careers</a></li>\n          <li><a href=\"https://www.blockchain.com/press\">Press</a></li>\n          <li><a href=\"https://blog.blockchain.com\">Blog</a></li>\n        </ul>\n      </li>\n      <li class=\"flex-space\"></li>\n      <li>\n        <form action=\"https://blockchain.info/search\" class=\"search-form\" method=\"GET\">\n          <input class=\"search-bar\" name=\"search\" placeholder=\"block, hash, transaction, etc...\" type=\"text\" />\n        </form>\n      </li>\n      <li>\n        <a class=\"wallet-button\" href=\"https://blockchain.info/wallet/#/signup\" target=\"_blank\">Get A Free Wallet</a>\n      </li>\n    </ul>\n  </nav>\n\n    \n<div class=\"page-header bg-grey mvn pt-90\" style=\"border-style:none;\">\n  <h1 class=\"pv-50 mvn center\">\n    Bitcoin Stats\n    <br>\n    <!-- Needs Translation --><p class=\"f-18 em-300 mt-10 mbn container\">Summary of bitcoin statistics for the previous 24 hour period.</p><!-- Needs Translation -->\n  </h1>\n</div>\n<div class=\"container container-fake\">\n    <div class=\"alert alert-block alert-error\" style=\"display: none;\" id=\"statserror\">Error loading stats</div>\n\n    <div id=\"statstable\">\n      <div class=\"col-md-6 pln\">\n        <!-- Needs Translation --><h3 class=\"upper mb-25 center-tablet mt-40\">Block Summary</h3><!-- Needs Translation -->\n        <table class=\"table table-striped\">\n          <tr>\n              <td width=\"50%\">Blocks Mined</td>\n              <td colspan=\"2\" id=\"n_blocks_mined\"></td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n          <tr>\n              <td>Time Between Blocks</td>\n              <td colspan=\"2\"><span id=\"minutes_between_blocks\"></span> minutes</td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n          <tr>\n              <td>Bitcoins Mined</td>\n              <td colspan=\"2\" id=\"n_btc_mined\"></td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n        </table>\n      </div>\n      <div class=\"col-md-6 prn\">\n        <h3 class=\"upper mb-25 center-tablet mt-40\">Market Summary</h3>\n        <table class=\"table table-striped\">\n          <tr>\n              <td width=\"50%\">Market Price</td>\n              <td colspan=\"2\" id=\"market_price_usd\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/market-price\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Trade Volume</td>\n              <td colspan=\"2\" id=\"trade_volume_usd\"></td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n          <tr>\n              <td>Trade Volume</td>\n              <td colspan=\"2\" id=\"trade_volume_btc\"></td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n        </table>\n      </div>\n\n      <div class=\"col-md-12 phn\">\n        <!-- Needs Translation --><h3 class=\"upper mb-25 center-tablet mt-40\">Transaction Summary</h3><!-- Needs Translation -->\n        <table class=\"table table-striped\">\n          <tr>\n              <td width=\"45%\">Total Transaction Fees (BTC)</td>\n              <td id=\"total_fees_btc\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/transaction-fees\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Number of Transactions</td>\n              <td id=\"n_tx\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/n-transactions\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Total Output Volume (BTC)</td>\n              <td id=\"total_btc_sent\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/output-volume?daysAverageString=7\">View Chart</a></td>\n\n          </tr>\n          <tr>\n              <td>Estimated Transaction Volume (BTC)</td>\n              <td id=\"estimated_btc_sent\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/estimated-transaction-volume?daysAverageString=7\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Estimated Transaction Volume (USD)</td>\n              <td> <span id=\"estimated_transaction_volume_usd\"></span></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/estimated-transaction-volume-usd?daysAverageString=7\">View Chart</a></td>\n          </tr>\n        </table>\n      </div>\n\n      <div class=\"col-md-12 phn\">\n        <table class=\"table table-striped\">\n          <h3 class=\"upper mb-25 center-tablet mt-40\">Mining Cost</h3>\n          <tr>\n              <td width=\"45%\">Total Miners Revenue (USD)</td>\n              <td id=\"miners_revenue_usd\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/miners-revenue\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td class=\"capitalize\">% earned from transaction fees</td>\n              <td id=\"miners_revenue_percent_fees\"></td>\n              <td class=\"hidden-xs\"></td>\n          </tr>\n          <tr>\n              <td class=\"capitalize\">% of transaction volume</td>\n              <td id=\"miners_revenue_percent_volume\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/cost-per-transaction-percent\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Cost per Transaction (USD)</td>\n              <td id=\"miners_cost_per_tx\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/cost-per-transaction\">View Chart</a></td>\n          </tr>\n        </table>\n      </div>\n\n      <div class=\"col-md-12 phn\">\n        <h3 class=\"upper mb-25 center-tablet mt-40\">Hash Rate and Electricity Consumption</h3>\n        <table class=\"table table-striped\">\n          <tr>\n              <td width=\"45%\">Difficulty</td>\n              <td id=\"difficulty\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/difficulty\">View Chart</a></td>\n          </tr>\n          <tr>\n              <td>Hash Rate</td>\n              <td id=\"hash_rate\"></td>\n              <td class=\"hidden-xs\"><a href=\"/charts/hash-rate\">View Chart</a></td>\n          </tr>\n        </table>\n      </div>\n\n      <div class=\"col-md-12 phn mb-40 f-14 links\">\n        <h3 class=\"upper mb-25 center-tablet mt-40\">Other Bitcoin Links</h3>\n        <div class=\"col-md-6 pln flex-column\">\n          <span><a href=\"/btc/unconfirmed-transactions\">Unconfirmed Transactions</a> - Transactions waiting to be included in a block</span>\n          <span><a href=\"/pools\">Mining Pool Stats</a> - Pie chart showing the market share of the top bitcoin mining pools</span>\n          <span><a href=\"/wallet\">My Wallet</a> - Manage your money with Bitcoin's most advanced web wallet.</span>\n        </div>\n      </div>\n    </div>\n</div>\n\n\n  <footer>\n    <div class=\"flex-container\">\n      <div class=\"footer-logo\">\n        <img alt=\"Blockchain Logo\" src=\"https://blockchain.info/Resources/bc-name-and-logo-dark-blue.svg\">\n      </div>\n      <div>\n        <h6>Products</h6>\n        <ol>\n          <li><a href=\"https://blockchain.info/wallet\">Wallet</a></li>\n          <li><a href=\"https://blockchain.info/api\">API</a></li>\n          <li><a href=\"https://www.blockchain.com/enterprise\" target=\"_blank\">Business</a></li>\n          <li><a href=\"https://www.blockchain.com/thunder\" target=\"_blank\">Thunder</a></li>\n          <li><a href=\"https://www.blockchain.com/research\" target=\"_blank\">Research</a></li>\n          <li><a href=\"https://blockchain.info\">Explorer</a></li>\n          <li><a href=\"https://blockchain.info/charts\">Charts</a></li>\n          <li><a href=\"https://blockchain.info/markets\">Markets</a></li>\n          <li><a href=\"https://blockchain.info/stats\">Stats</a></li>\n        </ol>\n      </div>\n      <div>\n        <h6>Company</h6>\n        <ol>\n          <li><a href=\"https://www.blockchain.com/about\" target=\"_blank\">About</a></li>\n          <li><a href=\"https://www.blockchain.com/team\" target=\"_blank\">Team</a></li>\n          <li><a href=\"https://www.blockchain.com/careers\" target=\"_blank\">Careers</a></li>\n          <li><a href=\"https://www.blockchain.com/interview\" target=\"_blank\">Interviewing</a></li>\n          <li><a href=\"https://www.blockchain.com/faq\" target=\"_blank\">FAQ</a></li>\n          <li><a href=\"https://www.blockchain.com/press\" target=\"_blank\">Press</a></li>\n          <li><a href=\"https://blog.blockchain.com\" target=\"_blank\">Blog</a></li>\n        </ol>\n      </div>\n      <div>\n        <h6>Support</h6>\n        <ol>\n          <li><a href=\"https://support.blockchain.com\" target=\"_blank\">Help Center</a></li>\n          <li><a href=\"https://blog.blockchain.com/category/tutorials-and-guides/\" target=\"_blank\">Tutorials</a></li>\n          <li><a href=\"https://blockchain.info/wallet/bitcoin-faq\">Learning Portal</a></li>\n          <li><a href=\"https://www.blockchain-status.com\" target=\"_blank\">Status</a></li>\n        </ol>\n      </div>\n      <div>\n        <div class=\"dropup\">\n          <a href=\"#\" class=\"dropdown-toggle\" data-toggle=\"dropdown\">\n            <span class=\"upper blue f-12\">English</span>\n            <i class=\"icon-down_arrow blue f-8\"></i>\n          </a>\n          <ul class=\"dropdown-menu dropdown-menu-right languages_select\" id=\"languages_select\" style=\"min-width:20px\">\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/id/stats?\" data-code=\"id\" title=\"Indonesian\"><span>Bahasa Indonesia</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/ms/stats?\" data-code=\"ms\" title=\"Malay\"><span>Bahasa Melayu</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/da/stats?\" data-code=\"da\" title=\"Danish\"><span>Dansk</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/de/stats?\" data-code=\"de\" title=\"German\"><span>Deutsch</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/en/stats?\" data-code=\"en\" title=\"English\"><span>English</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/es/stats?\" data-code=\"es\" title=\"Spanish\"><span>Español</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/fr/stats?\" data-code=\"fr\" title=\"French\"><span>Français</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/it/stats?\" data-code=\"it\" title=\"Italian\"><span>Italiano</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/hu/stats?\" data-code=\"hu\" title=\"Hungarian\"><span>Magyar</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/nl/stats?\" data-code=\"nl\" title=\"Dutch\"><span>Nederlands</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/no/stats?\" data-code=\"no\" title=\"Norwegian\"><span>Norsk</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/pl/stats?\" data-code=\"pl\" title=\"Polish\"><span>Polski</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/pt/stats?\" data-code=\"pt\" title=\"Portuguese\"><span>Português</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/ro/stats?\" data-code=\"ro\" title=\"Romanian\"><span>Română</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/sl/stats?\" data-code=\"sl\" title=\"Slovenian\"><span>Slovenščina</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/fi/stats?\" data-code=\"fi\" title=\"Finnish\"><span>Suomi</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/sv/stats?\" data-code=\"sv\" title=\"Swedish\"><span>Svenska</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/vi/stats?\" data-code=\"vi\" title=\"Vietnam\"><span>Tiếng</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/tr/stats?\" data-code=\"tr\" title=\"Turkish\"><span>Türkçe</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/el/stats?\" data-code=\"el\" title=\"Greek\"><span>Ελληνικά</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/ru/stats?\" data-code=\"ru\" title=\"Russian\"><span>Русский</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/bg/stats?\" data-code=\"bg\" title=\"Bulgarian\"><span>български език</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/hi/stats?\" data-code=\"hi\" title=\"Hindi\"><span>हिन्दी</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/th/stats?\" data-code=\"th\" title=\"Thai\"><span>ภาษาไทย</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/zh-cn/stats?\" data-code=\"zh-cn\" title=\"Chinese\"><span>中文(简体)</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/zh-tw/stats?\" data-code=\"zh-tw\" title=\"Chinese\"><span>中文(繁體)</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/ja/stats?\" data-code=\"ja\" title=\"Japanese\"><span>日本語</span></a></li>\n            <li><a tabindex=\"-1\" href=\"https://blockchain.info/ko/stats?\" data-code=\"ko\" title=\"Korean\"><span>한국어</span></a></li>\n            \n          </ul>\n        </div>\n      </div>\n    </div>\n    <div class=\"flex-container\">\n      <div class=\"copyright\">\n        <span>&copy;&nbsp;2017 Blockchain Luxembourg S.A. All Rights Reserved.</span>\n        <a href=\"https://blockchain.com/privacy\" target=\"_blank\">Privacy</a>\n        <a href=\"https://blockchain.com/terms\" target=\"_blank\">Terms</a>\n        <a href=\"https://blockchain.com/legal\" rel=\"noopener noreferrer\" target=\"_blank\">Law Enforcement Guide</a>\n        <a href=\"https://blockchain.info/advertise\" rel=\"noopener noreferrer\">Advertise</a>\n      </div>\n      <div class=\"social-media\">\n        <a href=\"https://play.google.com/store/apps/details?id=piuk.blockchain.android&hl=en\" target=\"_blank\" rel=\"noreferrer nofollow\">\n          <img src=\"https://blockchain.info/Resources/android-footer-logo.svg\" alt=\"Android App Icon\">\n        </a>\n        <a href=\"https://itunes.apple.com/us/app/blockchain-bitcoin-wallet/id493253309?mt=8\" target=\"_blank\" rel=\"noreferrer nofollow\">\n          <img src=\"https://blockchain.info/Resources/apple-footer-logo.svg\" alt=\"iOS App Icon\">\n        </a>\n        <a href=\"https://twitter.com/blockchain\" target=\"_blank\" rel=\"noreferrer nofollow\">\n          <img src=\"https://blockchain.info/Resources/twitter-footer-logo.svg\" alt=\"Twitter Icon\">\n        </a>\n        <a href=\"https://www.linkedin.com/company/blockchain\" target=\"_blank\" rel=\"noreferrer nofollow\">\n          <img src=\"https://blockchain.info/Resources/linkedin-footer-logo.svg\" alt=\"LinkedIn Icon\">\n        </a>\n        <a href=\"https://www.facebook.com/blockchain/\" target=\"_blank\" rel=\"noreferrer nofollow\">\n          <img src=\"https://blockchain.info/Resources/facebook-footer-logo.svg\" alt=\"Facebook Icon\">\n        </a>\n      </div>\n    </div>\n  </footer>\n  </body>\n</html>\n",
+  "costUsd": 0.01,
+  "receiptHash": "0x87e3ab7c150570edb71ad91a47744bb154e3c83d7434fad9caf0738165966fbc",
+  "signalHash": "0x2085e8dc9ec97ed4b9d190f7d43158fb6c519e9394846757f256d6b4f33888a9",
+  "rail": "escrow"
+ },
+ {
+  "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+  "params": {
+   "address": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+   "block": 26543942,
+   "chain": "ethereum",
+   "metric": "balance"
+  },
+  "minerId": "4435",
+  "result": {
+   "balance_gwei": null,
+   "address": null,
+   "block": null,
+   "chain": "ethereum",
+   "tx_count": null
+  },
+  "costUsd": 0.01,
+  "receiptHash": "0x9b26c2d851040b6cf9a38157151a63704fada0d42b96c49d4a6dcb40f685598a",
+  "signalHash": "0x0c4b0f53448b33e2b656f3bbd91edd265c466d5b809bfcf970e34864f6ddb254",
+  "rail": "escrow"
+ }
+]

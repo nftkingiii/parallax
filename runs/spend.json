@@ -1,0 +1,54 @@
+{
+ "totalCapUsd": 0.4,
+ "spentUsd": 0.06,
+ "entries": [
+  {
+   "at": "2026-12-02T17:32:43.185Z",
+   "intent": "GAS_PRICE_GENERAL",
+   "minerId": "6194",
+   "usd": 0.01,
+   "receipt": "0x85b7d3ddb66f992b0f3b784a4352994a80484a93c694b6a62227253db6227f0c",
+   "signal": "0x529c9499177c638717680b1d69e415d7661558450e0875a90f601a4c3c1146cf"
+  },
+  {
+   "at": "2026-12-02T17:33:10.700Z",
+   "intent": "GAS_PRICE_GENERAL",
+   "minerId": "4756",
+   "usd": 0.01,
+   "receipt": "0x2ed26ef02257e440bb4e07cc2ee287121339cf6b470fd44463f6ea15dbe91633",
+   "signal": "0x3bec68f26a952689a24e1a4a8dfcc75b0cb1eeaf8d8774eca95ce8b548b2e04c"
+  },
+  {
+   "at": "2026-12-02T17:33:23.172Z",
+   "intent": "GAS_PRICE_GENERAL",
+   "minerId": "6194",
+   "usd": 0.01,
+   "receipt": "0x62dceaa0648e09448aee8c9a578be9b7b60491b1acb1030e40e0dd4b8ef56298",
+   "signal": "0x275e074cc5207ba3a8242ab937ab0568614eb24f4a85eed9eaa40ffb7c0bf1ab"
+  },
+  {
+   "at": "2026-12-02T17:33:34.061Z",
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "minerId": "4865",
+   "usd": 0.01,
+   "receipt": "0xdfebee1213c1a8fc9def7a81a9fb9ba1eea58da9ae7cddef7d8e27a5b8955dac",
+   "signal": "0x2896afa0fa90df4b4b64b9c8612c3ef210198fdc091a3132e69b2c929ebc2421"
+  },
+  {
+   "at": "2026-12-02T17:34:00.025Z",
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "3626",
+   "usd": 0.01,
+   "receipt": "0x87e3ab7c150570edb71ad91a47744bb154e3c83d7434fad9caf0738165966fbc",
+   "signal": "0x2085e8dc9ec97ed4b9d190f7d43158fb6c519e9394846757f256d6b4f33888a9"
+  },
+  {
+   "at": "2026-12-02T17:34:12.176Z",
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "4435",
+   "usd": 0.01,
+   "receipt": "0x9b26c2d851040b6cf9a38157151a63704fada0d42b96c49d4a6dcb40f685598a",
+   "signal": "0x0c4b0f53448b33e2b656f3bbd91edd265c466d5b809bfcf970e34864f6ddb254"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "GAS_PRICE_GENERAL": {
+  "params": [
+   "chain"
+  ],
+  "scored": [
+   "gas_price_gwei"
+  ]
+ },
+ "ONCHAIN_METRIC_VERIFY_GENERAL": {
+  "params": [
+   "address",
+   "block",
+   "chain",
+   "metric"
+  ],
+  "scored": [
+   "balance_gwei"
+  ]
+ },
+ "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL": {
+  "params": [
+   "token"
+  ],
+  "scored": [
+   "total_supply"
+  ]
+ }
+}

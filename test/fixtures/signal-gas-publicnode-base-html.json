@@ -1,0 +1,61 @@
+{
+ "signal_hash": "0x3bec68f26a952689a24e1a4a8dfcc75b0cb1eeaf8d8774eca95ce8b548b2e04c",
+ "kind": "direct_result",
+ "signal": {
+  "id": "17598a1d-44e1-4eb5-8b23-92c8e5185491",
+  "signal_hash": "0x3bec68f26a952689a24e1a4a8dfcc75b0cb1eeaf8d8774eca95ce8b548b2e04c",
+  "kind": "direct_result",
+  "wallet_address": "0xd2a44aae0251330302fcd8f47fd071de86bbeae0",
+  "miner_slug": "gas-publicnode-rpc",
+  "subnet_id": "4756",
+  "intent_id": "GAS_PRICE_GENERAL",
+  "result_id": "46a9c355-360f-4862-8be5-0634b7389fb7",
+  "created_at": "2026-12-02T17:33:10.982859Z"
+ },
+ "payload": {
+  "intent_id": "GAS_PRICE_GENERAL",
+  "miner_slug": "gas-publicnode-rpc",
+  "subnet_id": "4756",
+  "wallet_address": "0xd2a44aae0251330302fcd8f47fd071de86bbeae0",
+  "request": "[intent] GAS_PRICE_GENERAL → {\"chain\":\"base\"}",
+  "response": "<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" data-next-head=\"\"/><link rel=\"icon\" href=\"/favicon.ico\" data-next-head=\"\"/><title data-next-head=\"\">RPC Gateway to Ethereum | PublicNode</title><meta name=\"description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><meta property=\"og:description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><meta property=\"og:title\" content=\"RPC Gateway to Ethereum\" data-next-head=\"\"/><meta property=\"og:type\" content=\"website\" data-next-head=\"\"/><meta property=\"og:image\" content=\"https://www.publicnode.com/thumbs/chains/ethereum.jpg\" data-next-head=\"\"/><meta property=\"og:url\" content=\"https://ethereum.publicnode.com\" data-next-head=\"\"/><meta name=\"twitter:card\" content=\"summary_large_image\" data-next-head=\"\"/><meta name=\"twitter:image\" content=\"https://www.publicnode.com/thumbs/chains/ethereum.jpg\" data-next-head=\"\"/><meta name=\"twitter:title\" content=\"RPC Gateway to Ethereum\" data-next-head=\"\"/><meta name=\"twitter:description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><link rel=\"canonical\" href=\"https://ethereum.publicnode.com\" data-next-head=\"\"/><script>(function(){\nvar failed=[],recovered=[],pending=0,settled=0,delays=[1000,3000],site=location.hostname.match(/(?:^|\\.)(publicnode\\.com|publicnode\\.dev)$/);\nfunction retry(t){var n=+t.getAttribute(\"data-pn-retry\")||0,src=t.getAttribute(\"data-pn-src\")||t.src;if(n>=delays.length)return;pending++;setTimeout(function(){var s=document.createElement(\"script\");s.src=n&&site?src.replace(/^[^/]*\\/\\/[^/]+/,\"https://www.\"+site[1]):src;s.setAttribute(\"data-pn-retry\",n+1);s.setAttribute(\"data-pn-src\",src);if(t.crossOrigin)s.crossOrigin=t.crossOrigin;s.onload=function(){var i=failed.indexOf(src);if(i!==-1)failed.splice(i,1);recovered.push({src:src,attempt:n+1,host:n&&site?\"www\":\"same\"});pending--;settled=Date.now();};document.head.appendChild(s);},delays[n]);}\naddEventListener(\"error\",function(e){var t=e.target;if(!t||t.tagName!==\"SCRIPT\"||!t.src||t.src.indexOf(\"/_next/\")===-1)return;\nif(t.hasAttribute(\"data-pn-retry\")){pending--;settled=Date.now();}else failed.push(t.src);\nif(!t.hasAttribute(\"data-webpack\")&&!(window.next&&window.next.router))retry(t);},true);\nfunction timing(src){var t;try{t=performance.getEntriesByName(src)[0];}catch(e){}return t?{src:src,status:t.responseStatus,size:t.encodedBodySize,ms:Math.round(t.duration),proto:t.nextHopProtocol}:{src:src,entry:false};}\nfunction probe(src,done){var c,fin=false,end=function(r){if(!fin){fin=true;done(r);}};if(!src||!window.fetch)return end();try{c=new AbortController();}catch(e){}setTimeout(function(){if(c)c.abort();end({error:\"timeout\"});},4000);try{fet",
+  "timestamp": "2026-12-02T17:32:53.046904333Z",
+  "_parallax_note": "response truncated to its first 3000 of 993951 characters for the fixture"
+ },
+ "result": {
+  "id": "46a9c355-360f-4862-8be5-0634b7389fb7",
+  "type": "direct",
+  "source": "user",
+  "status": "success",
+  "created_at": "2026-12-02T17:33:10.957525Z",
+  "signal_hash": "0x3bec68f26a952689a24e1a4a8dfcc75b0cb1eeaf8d8774eca95ce8b548b2e04c",
+  "routing_mode": "auto",
+  "question": {
+   "hash": "5295d79fc743be26d29d8e61e456b52c66973dc56b130bfd867b44a106be2fe6",
+   "text": "[intent] GAS_PRICE_GENERAL → {\"chain\":\"base\"}",
+   "category": "",
+   "interest_score": 0,
+   "affected_pct": 0,
+   "audience_pct": 0,
+   "source_url": ""
+  },
+  "routing": {
+   "subnet_id": "4756",
+   "subnet_name": "Gas Publicnode Rpc",
+   "miner_slug": "gas-publicnode-rpc",
+   "reasoning": "Intent: Intent: miner gas-publicnode-rpc given by the caller\nMiner: The user is asking for the gas price on the 'base' blockchain. The miner 'Gas Publicnode Rpc' has an endpoint '/query' that serves the 'GAS_PRICE' intent. The provided parameters include 'chain' which maps to the 'query.chain' field in the miner's configuration. Therefore, this endpoint is suitable for the GAS_PRICE_GENERAL intent.\nMiner: The intent GAS_PRICE_GENERAL matches the endpoint description for GAS_PRICE. The question requires the chain to be 'base', which is passed as the value for the unused placeholder parameter '_' as per the endpoint configuration.",
+   "intent": "GAS_PRICE_GENERAL"
+  },
+  "execution": {
+   "result": "<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" data-next-head=\"\"/><link rel=\"icon\" href=\"/favicon.ico\" data-next-head=\"\"/><title data-next-head=\"\">RPC Gateway to Ethereum | PublicNode</title><meta name=\"description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><meta property=\"og:description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><meta property=\"og:title\" content=\"RPC Gateway to Ethereum\" data-next-head=\"\"/><meta property=\"og:type\" content=\"website\" data-next-head=\"\"/><meta property=\"og:image\" content=\"https://www.publicnode.com/thumbs/chains/ethereum.jpg\" data-next-head=\"\"/><meta property=\"og:url\" content=\"https://ethereum.publicnode.com\" data-next-head=\"\"/><meta name=\"twitter:card\" content=\"summary_large_image\" data-next-head=\"\"/><meta name=\"twitter:image\" content=\"https://www.publicnode.com/thumbs/chains/ethereum.jpg\" data-next-head=\"\"/><meta name=\"twitter:title\" content=\"RPC Gateway to Ethereum\" data-next-head=\"\"/><meta name=\"twitter:description\" content=\"Fastest, free-est, and privacy first RPC endpoint for the Ethereum network. Connect reliably to Web3 with ease!\" data-next-head=\"\"/><link rel=\"canonical\" href=\"https://ethereum.publicnode.com\" data-next-head=\"\"/><script>(function(){\nvar failed=[],recovered=[],pending=0,settled=0,delays=[1000,3000],site=location.hostname.match(/(?:^|\\.)(publicnode\\.com|publicnode\\.dev)$/);\nfunction retry(t){var n=+t.getAttribute(\"data-pn-retry\")||0,src=t.getAttribute(\"data-pn-src\")||t.src;if(n>=delays.length)return;pending++;setTimeout(function(){var s=document.createElement(\"script\");s.src=n&&site?src.replace(/^[^/]*\\/\\/[^/]+/,\"https://www.\"+site[1]):src;s.setAttribute(\"data-pn-retry\",n+1);s.setAttribute(\"data-pn-src\",src);if(t.crossOrigin)s.crossOrigin=t.crossOrigin;s.onload=function(){var i=failed.indexOf(src);if(i!==-1)failed.splice(i,1);recovered.push({src:src,attempt:n+1,host:n&&site?\"www\":\"same\"});pending--;settled=Date.now();};document.head.appendChild(s);},delays[n]);}\naddEventListener(\"error\",function(e){var t=e.target;if(!t||t.tagName!==\"SCRIPT\"||!t.src||t.src.indexOf(\"/_next/\")===-1)return;\nif(t.hasAttribute(\"data-pn-retry\")){pending--;settled=Date.now();}else failed.push(t.src);\nif(!t.hasAttribute(\"data-webpack\")&&!(window.next&&window.next.router))retry(t);},true);\nfunction timing(src){var t;try{t=performance.getEntriesByName(src)[0];}catch(e){}return t?{src:src,status:t.responseStatus,size:t.encodedBodySize,ms:Math.round(t.duration),proto:t.nextHopProtocol}:{src:src,entry:false};}\nfunction probe(src,done){var c,fin=false,end=function(r){if(!fin){fin=true;done(r);}};if(!src||!window.fetch)return end();try{c=new AbortController();}catch(e){}setTimeout(function(){if(c)c.abort();end({error:\"timeout\"});},4000);try{fet…[truncated 993951]",
+   "cost_usd": 0.01,
+   "duration_ms": 580,
+   "timestamp": "2026-12-02T17:32:53.046904333Z"
+  }
+ },
+ "verification": {
+  "algorithm": "keccak256",
+  "commitment": "payload",
+  "verified": true
+ }
+}
