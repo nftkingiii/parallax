@@ -235,3 +235,14 @@ test("outcomeOf: only answers that passed the record check count", () => {
     "split",
   );
 });
+
+test("quarantine: a miner whose paid answer failed the check is held for the window, then asked again", async () => {
+  const { Quarantine } = await import("../src/quarantine.ts");
+  let now = Date.parse("2026-12-02T18:00:00Z");
+  const q = new Quarantine(null, 6, () => now);
+  q.add([{ intent: "GAS_PRICE_GENERAL", params: {}, why: "", rpc: null, outcome: "no_trusted_answer", attempts: [{ minerId: "4756", rank: 1, receipt: "0xe3ec", checkFailure: "the miner returned no structured data" }, { minerId: "4756", rank: 1, error: "expected a 402 challenge, got 503" }] }]);
+  assert.match(q.reason("GAS_PRICE_GENERAL", "4756")!, /no structured data/);
+  assert.equal(q.reason("ONCHAIN_METRIC_VERIFY_GENERAL", "4756"), null);
+  now += 7 * 3600_000;
+  assert.equal(q.reason("GAS_PRICE_GENERAL", "4756"), null);
+});
