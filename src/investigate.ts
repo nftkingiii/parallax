@@ -141,7 +141,10 @@ export interface Deps {
   signer: Signer;
   miners: any[];
   budget: Budget;
+  /** Paid asks per question (miners skipped by `skip` do not count). */
   maxTries?: number;
+  /** A reason not to ask this miner now (e.g. it failed the record check recently), or null. */
+  skip?: (intent: string, minerId: string) => string | null;
   ask?: typeof askPaid;
   lookup?: typeof lookupSignal;
   spec?: (intent: string) => Promise<IntentSpec | null>;
@@ -165,11 +168,20 @@ export async function investigate(q: Question, deps: Deps): Promise<Finding> {
   const log = deps.log ?? (() => {});
   let spec: IntentSpec | null = null;
   for (let i = 0; i < 3 && !spec; i++) spec = await (deps.spec ?? intentSpec)(q.intent).catch(() => null);
-  const ranked = rankFor(q.intent, deps.miners).slice(0, deps.maxTries ?? 2);
+  const ranked = rankFor(q.intent, deps.miners);
+  const maxTries = deps.maxTries ?? 2;
   const attempts: Attempt[] = [];
   let verify: string | undefined;
+  let tries = 0;
   for (const r of ranked) {
+    if (tries >= maxTries) break;
     const base: Attempt = { minerId: r.minerId, slug: r.slug, rank: r.rank, score: r.score, epoch: r.epoch };
+    const held = deps.skip?.(q.intent, r.minerId);
+    if (held) {
+      attempts.push({ ...base, error: `not asked: ${held}` });
+      continue;
+    }
+    tries++;
     const allowance = deps.budget.allowance();
     if (!allowance) {
       attempts.push({ ...base, error: "spend cap reached; not asked" });

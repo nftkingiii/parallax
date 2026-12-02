@@ -52,8 +52,9 @@ export const CHAINS: ChainConfig[] = [
     chain: "base",
     kind: "evm",
     chainIdHex: "0x2105",
-    staleAfter: 15,
-    commonLag: 20,
+    // Base now makes about 5 blocks a second (65,213,566 -> 65,218,746 in 1,046 s in our own runs), so 50 blocks is ~10 s.
+    staleAfter: 50,
+    commonLag: 60,
     maxAgeSec: 30,
     providers: [
       { id: "base.org", url: "https://mainnet.base.org" },

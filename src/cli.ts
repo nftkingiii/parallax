@@ -1,7 +1,7 @@
 // Parallax: probe public RPC providers on Ethereum, Base and Solana, score them, flag discrepancies, and (with --buy)
 // check the same facts with Telegraph's best-ranked miners.
-//   tsx src/cli.ts once  [--buy] [--chains ethereum,base,solana] [--out runs]
-//   tsx src/cli.ts watch [--every 10] [--buy] [--buy-every 6] [--cycles N]
+//   tsx src/cli.ts once  [--buy] [--tries 2] [--recheck] [--run-cap 0.1] [--chains ethereum,base,solana] [--out runs]
+//   tsx src/cli.ts watch [--every 10] [--buy] [--buy-every 6] [--cycles N] (same buying options)
 import { appendFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { argv, env, exit } from "node:process";
@@ -12,6 +12,7 @@ import { Budget } from "./budget.ts";
 import { investigate, plan, type Finding } from "./investigate.ts";
 import { fetchMiners, ledgerAvailableUsd, signerFromEnv, type Signer } from "./telegraph.ts";
 import { markdown, type Report } from "./report.ts";
+import { Quarantine } from "./quarantine.ts";
 
 const args = argv.slice(2);
 const mode = args[0];
@@ -34,6 +35,8 @@ const budget = new Budget(join(outDir, "spend.json"), {
   runCapUsd: Number(opt("run-cap", env.PARALLAX_RUN_CAP_USD ?? "0.1")),
 });
 const MIN_ESCROW_USD = 0.05;
+const quarantine = new Quarantine(join(outDir, "quarantine.json"), Number(env.PARALLAX_QUARANTINE_HOURS ?? "6"));
+const tries = Number(opt("tries", env.PARALLAX_TRIES ?? "2"));
 
 /** Free reads (miner list, ledger) are retried on a failed connection; paid asks never are. */
 async function retry<T>(f: () => Promise<T>, tries = 3): Promise<T> {
@@ -85,8 +88,9 @@ async function cycle(buy: boolean): Promise<Report> {
       telegraph.enabled = true;
       for (const q of plan(rounds, scores)) {
         log(`telegraph: ${q.intent} ${JSON.stringify(q.params)} (${q.why})`);
-        telegraph.findings.push(await investigate(q, { signer, miners, budget, log }));
+        telegraph.findings.push(await investigate(q, { signer, miners, budget, log, maxTries: tries, skip: flag("recheck") ? undefined : (i, m) => quarantine.reason(i, m) }));
       }
+      quarantine.add(telegraph.findings);
       telegraph.ledgerAfterUsd = await retry(() => ledgerAvailableUsd(signer!.address)).catch(() => null);
     } catch (e) {
       telegraph.reason = (e as Error).message.slice(0, 200);

@@ -1,0 +1,75 @@
+{
+ "hours": 6,
+ "entries": [
+  {
+   "intent": "GAS_PRICE_GENERAL",
+   "minerId": "4756",
+   "at": "2026-12-02T17:34:17.090Z",
+   "reason": "the miner returned no structured data (Telegraph recorded a non-JSON response)",
+   "receipt": "0x2ed26ef02257e440bb4e07cc2ee287121339cf6b470fd44463f6ea15dbe91633"
+  },
+  {
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "minerId": "4865",
+   "at": "2026-12-02T17:34:17.090Z",
+   "reason": "answer has no value for total_supply",
+   "receipt": "0xdfebee1213c1a8fc9def7a81a9fb9ba1eea58da9ae7cddef7d8e27a5b8955dac"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "3626",
+   "at": "2026-12-02T17:34:17.090Z",
+   "reason": "the miner returned no structured data (Telegraph recorded a non-JSON response)",
+   "receipt": "0x87e3ab7c150570edb71ad91a47744bb154e3c83d7434fad9caf0738165966fbc"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "4435",
+   "at": "2026-12-02T17:34:17.090Z",
+   "reason": "empty answer (nothing beyond our own question)",
+   "receipt": "0x9b26c2d851040b6cf9a38157151a63704fada0d42b96c49d4a6dcb40f685598a"
+  },
+  {
+   "intent": "GAS_PRICE_GENERAL",
+   "minerId": "4756",
+   "at": "2026-12-02T17:40:12.494Z",
+   "reason": "the miner returned no structured data (Telegraph recorded a non-JSON response)",
+   "receipt": "0xe3ec85f696cb57acf0c8c2fdadd0823d86395ceb1b23cccca6b27c4e40223815"
+  },
+  {
+   "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+   "minerId": "4865",
+   "at": "2026-12-02T17:40:12.494Z",
+   "reason": "answer has no value for total_supply",
+   "receipt": "0x77e8ae6a19938652a51a6f2651b0e1f19ed40ea4adcd4bf65ec91e8b50c86eaf"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "3626",
+   "at": "2026-12-02T17:40:12.494Z",
+   "reason": "the miner returned no structured data (Telegraph recorded a non-JSON response)",
+   "receipt": "0xeef793388542629722380166e9ff68b001124ed92b48cb2840fe89afb7240cfe"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "4435",
+   "at": "2026-12-02T17:40:12.494Z",
+   "reason": "empty answer (nothing beyond our own question)",
+   "receipt": "0x2b8e671c92fa87af62bc252e7bf2ddd8e1d3eb36851cf1a56786a78c2ef328d8"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "3637",
+   "at": "2026-12-02T17:56:59.216Z",
+   "reason": "the miner returned no structured data (Telegraph recorded a non-JSON response)",
+   "receipt": "0xda939f37bca4a86b97b440cba56c658a6c2d970b601e0d1c1fa5918b1193b479"
+  },
+  {
+   "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+   "minerId": "3627",
+   "at": "2026-12-02T17:56:59.216Z",
+   "reason": "answer has no value for balance_gwei",
+   "receipt": "0xcb5e3ce4f3f461a8e032fd841c67008b5e32b43bc1c258ee70d0acd7196e85a4"
+  }
+ ]
+}
