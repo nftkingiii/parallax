@@ -3,11 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "once": "tsx src/cli.ts once",
     "watch": "tsx src/cli.ts watch",
-    "test": "tsx --test test/*.test.ts"
+    "test": "tsx --test test/*.test.ts",
+    "sla": "tsx src/assure.ts sla",
+    "claims": "tsx src/assure.ts claims claims/*.json"
   },
-  "dependencies": { "tsx": "4.19.0", "viem": "2.21.0" }
+  "dependencies": {
+    "tsx": "4.19.0",
+    "viem": "2.21.0"
+  }
 }

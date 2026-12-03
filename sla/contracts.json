@@ -1,0 +1,53 @@
+{
+  "_notice": "ILLUSTRATIVE contract terms written for this demo. They are not any provider's real terms. The public, keyless endpoints Parallax measures have no contract and owe no credits; real enterprise RPC contracts differ in targets, measurement method, exclusions and credit schedule.",
+  "classes": {
+    "evm-rpc-standard": {
+      "label": "Illustrative standard plan for an EVM JSON-RPC endpoint",
+      "chains": ["ethereum", "base"],
+      "monthlyFeeUsd": 500,
+      "availabilityTargetPct": 99.9,
+      "freshness": { "maxLagBlocks": { "ethereum": 3, "base": 50 }, "targetPct": 99.0 },
+      "latencyP95TargetMs": 1500,
+      "correctness": "no block hash, value or chain-id answer that differs from the provider majority",
+      "credits": {
+        "availability": [
+          { "belowPct": 99.9, "creditPct": 10 },
+          { "belowPct": 99.0, "creditPct": 25 },
+          { "belowPct": 95.0, "creditPct": 100 }
+        ],
+        "freshnessBelowTarget": 10,
+        "latencyAboveTarget": 5,
+        "perCorrectnessIncident": 10,
+        "capPct": 100
+      },
+      "exclusions": {
+        "faults": ["network"],
+        "why": "A call that never reached the provider (DNS lookup or connection failed on our side) is a customer-side failure, not downtime. Parallax retries it once and labels it 'network'."
+      }
+    },
+    "solana-rpc-standard": {
+      "label": "Illustrative standard plan for a Solana JSON-RPC endpoint",
+      "chains": ["solana"],
+      "monthlyFeeUsd": 500,
+      "availabilityTargetPct": 99.9,
+      "freshness": { "maxLagBlocks": { "solana": 150 }, "targetPct": 99.0 },
+      "latencyP95TargetMs": 2000,
+      "correctness": "no block hash or value answer that differs from the provider majority",
+      "credits": {
+        "availability": [
+          { "belowPct": 99.9, "creditPct": 10 },
+          { "belowPct": 99.0, "creditPct": 25 },
+          { "belowPct": 95.0, "creditPct": 100 }
+        ],
+        "freshnessBelowTarget": 10,
+        "latencyAboveTarget": 5,
+        "perCorrectnessIncident": 10,
+        "capPct": 100
+      },
+      "exclusions": {
+        "faults": ["network"],
+        "why": "A call that never reached the provider (DNS lookup or connection failed on our side) is a customer-side failure, not downtime."
+      }
+    }
+  }
+}

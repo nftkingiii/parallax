@@ -22,8 +22,14 @@ const opt = (name: string, dflt?: string) => {
 };
 const flag = (name: string) => args.includes(`--${name}`);
 
+if (mode === "sla" || mode === "claims") {
+  // Service assurance over recorded runs: see src/assure.ts.
+  const { spawnSync } = await import("node:child_process");
+  const r = spawnSync(process.execPath, [...process.execArgv, new URL("./assure.ts", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"), ...args], { stdio: "inherit" });
+  exit(r.status ?? 1);
+}
 if (mode !== "once" && mode !== "watch") {
-  console.error("usage: tsx src/cli.ts once|watch [--buy] [--every MIN] [--buy-every CYCLES] [--cycles N] [--chains a,b] [--out DIR]");
+  console.error("usage: tsx src/cli.ts once|watch|sla|claims [--buy] [--every MIN] [--buy-every CYCLES] [--cycles N] [--chains a,b] [--out DIR]");
   exit(2);
 }
 
