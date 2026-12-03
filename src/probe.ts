@@ -62,12 +62,13 @@ const hexNum = (h: unknown) => (typeof h === "string" && /^0x[0-9a-f]+$/i.test(h
 const hexBig = (h: unknown) => (typeof h === "string" && /^0x[0-9a-f]*$/i.test(h) ? BigInt(h === "0x" ? "0x0" : h).toString() : undefined);
 
 async function evmHead(p: Provider, http: Fetch, timeoutMs: number): Promise<ProviderObs> {
-  const chainId = await rpc(p.url, "eth_chainId", [], timeoutMs, http);
+  // Head first, so every provider's head is read at about the same moment; a slow chain-id call would otherwise delay it.
   const head = map<any, Head>(
     await rpc(p.url, "eth_getBlockByNumber", ["latest", false], timeoutMs, http),
     (b) => (b && hexNum(b.number) !== undefined ? { height: hexNum(b.number)!, hash: b.hash, timestamp: hexNum(b.timestamp) } : undefined),
     "latest block",
   );
+  const chainId = await rpc(p.url, "eth_chainId", [], timeoutMs, http);
   const gasPriceWei = map(await rpc(p.url, "eth_gasPrice", [], timeoutMs, http), hexBig, "gas price");
   return { provider: p.id, url: p.url, chainId: map(chainId, (v) => (typeof v === "string" ? v.toLowerCase() : undefined), "chain id"), head, gasPriceWei, reads: {} };
 }

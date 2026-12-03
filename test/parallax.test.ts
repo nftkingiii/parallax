@@ -246,3 +246,11 @@ test("quarantine: a miner whose paid answer failed the check is held for the win
   now += 7 * 3600_000;
   assert.equal(q.reason("GAS_PRICE_GENERAL", "4756"), null);
 });
+
+test("real round (2026-12-03 14:27Z): one Base head read 10 s late does not make the other five stale", () => {
+  const r = (JSON.parse(readFileSync(new URL("./fixtures/rounds-2026-12-03T1426Z.json", import.meta.url), "utf8")) as ChainRound[]).find((c) => c.chain === "base")!;
+  const s = scoreRound(r);
+  assert.equal(s.bestHead! - s.providers.find((p) => p.provider === "drpc")!.head!, 63); // what the old best-head rule saw
+  assert.equal(s.discrepancies.filter((d) => d.kind === "stale_head").length, 0);
+  assert.equal(s.providers.find((p) => p.provider === "1rpc")!.lag, 0);
+});

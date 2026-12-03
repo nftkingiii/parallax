@@ -20,7 +20,7 @@ export interface ProviderScore {
   url: string;
   available: boolean;
   head: number | null;
-  /** Blocks/slots behind the best head seen this round. */
+  /** Blocks/slots behind the median head of this round (0 when at or ahead of it). */
   lag: number | null;
   /** Seconds between the head's own timestamp and our wall clock. */
   ageSec: number | null;
@@ -100,6 +100,10 @@ export function scoreRound(round: ChainRound): ChainScore {
 
   const heads = round.providers.filter((o) => o.head.ok).map((o) => o.head.value!.height);
   const bestHead = heads.length ? Math.max(...heads) : null;
+  // Lag is measured against the median head, not the highest: a provider whose head was read late (after a slow
+  // first call; seen live on 1rpc at 2026-12-03 14:27Z, 60 Base blocks "ahead") must not make everyone else stale.
+  const sortedHeads = [...heads].sort((a, b) => a - b);
+  const refHead = heads.length ? sortedHeads[Math.floor((sortedHeads.length - 1) / 2)] : null;
   const hashes = round.providers.filter((o) => o.common?.ok && typeof o.common.value === "string").map((o) => o.common!.value as string);
   const majorityHash = majority(hashes);
   if (hashes.length >= 2 && majorityHash === null) add("*", "no_majority", "block hash at common height", { height: round.commonHeight, answers: hashes });
@@ -125,9 +129,9 @@ export function scoreRound(round: ChainRound): ChainScore {
     }
     if (o.chainId?.ok && cfg.chainIdHex && o.chainId.value !== cfg.chainIdHex) flag("wrong_chain", "eth_chainId", { expected: cfg.chainIdHex, got: o.chainId.value });
     const h = o.head.value!;
-    const lag = bestHead! - h.height;
+    const lag = Math.max(0, refHead! - h.height);
     const ageSec = h.timestamp !== undefined ? round.wallClockSec - h.timestamp : null;
-    if (lag > cfg.staleAfter) flag("stale_head", "head", { head: h.height, bestHead, lag, staleAfter: cfg.staleAfter });
+    if (lag > cfg.staleAfter) flag("stale_head", "head", { head: h.height, medianHead: refHead, bestHead, lag, staleAfter: cfg.staleAfter });
     if (ageSec !== null && ageSec > cfg.maxAgeSec) flag("old_head", "head timestamp", { head: h.height, ageSec, maxAgeSec: cfg.maxAgeSec });
     const fresh = lag <= cfg.staleAfter && (ageSec === null || ageSec <= cfg.maxAgeSec);
 
