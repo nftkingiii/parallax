@@ -89,3 +89,10 @@ test("claim: an over-claim is cut to the schedule; a claim outside the measured 
   assert.equal(outside.verdict, "INVALID");
   assert.match(outside.reasons[0], /no measurements/);
 });
+
+test("claim: a DNS failure on a side call while the head answered is our side, not downtime (1rpc, 17:30 round)", () => {
+  const v = adjudicate(claim({ provider: "ethereum/1rpc", claimedCreditPct: 10 }), rounds(), contracts);
+  assert.equal(v.verdict, "INVALID");
+  assert.equal(v.measured.availability!.down, 0);
+  assert.ok(v.reasons.some((r) => /eth_chainId: ENOTFOUND/.test(r)));
+});

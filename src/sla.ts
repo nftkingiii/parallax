@@ -39,6 +39,8 @@ export interface Sample {
   lag?: number;
   latencyMs?: number;
   incidents: Discrepancy[];
+  /** Other calls in this round that never reached the provider (our network): name and detail. */
+  ourSide: string[];
 }
 
 export const providerKey = (chain: string, provider: string) => `${chain}/${provider}`;
@@ -57,12 +59,14 @@ export function samplesOf(rounds: ChainRound[], excluded: (chain: string) => str
     const score = scoreRound(r);
     const best = score.bestHead;
     for (const o of r.providers) {
+      const others: [string, any][] = [["eth_chainId", o.chainId], ["gas price", o.gasPriceWei], ["block at common height", o.common], ...Object.entries(o.reads)];
+      const ourSide = others.filter(([, c]) => c && !c.ok && c.fault === "network").map(([n, c]) => `${n}: ${c.detail}`);
       const incidents = score.discrepancies.filter((d) => d.provider === o.provider && d.severity === "critical");
       if (o.head.ok) {
-        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: true, lag: best! - o.head.value!.height, latencyMs: o.head.latencyMs, incidents });
+        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: true, lag: best! - o.head.value!.height, latencyMs: o.head.latencyMs, incidents, ourSide });
       } else {
         const ex = excluded(r.chain).includes(o.head.fault ?? "");
-        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: ex ? null : false, fault: o.head.fault, status: o.head.status, detail: o.head.detail, incidents });
+        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: ex ? null : false, fault: o.head.fault, status: o.head.status, detail: o.head.detail, incidents, ourSide });
       }
     }
   }
@@ -236,6 +240,11 @@ export function adjudicate(claim: Claim, rounds: ChainRound[], contracts: Contra
       `measured availability ${a.availability.pct ?? "n/a"}% over ${a.availability.up + a.availability.down} counted samples (${a.availability.down} down), target ${a.availability.targetPct}%`,
     );
     if (a.availability.excluded) reasons.push(`${a.availability.excluded} sample(s) excluded: the call never reached the provider (${c.exclusions.faults.join(", ")} on our side), so they are not provider downtime`);
+    const mine = samples.filter((x) => x.provider === provider && x.up === true && x.ourSide.length);
+    if (mine.length) {
+      reasons.push(`in ${mine.length} round(s) another call to this provider failed on our side (DNS/connection) while its head call answered, e.g. ${mine[0].at} ${mine[0].ourSide[0]}`);
+      ev = [...ev, ...evidence(mine, (x) => `our side, provider answered the head call: ${x.ourSide.join("; ").slice(0, 100)}`)];
+    }
     if (!breached && a.availability.excluded && a.availability.down === 0) reasons.push("every failure in the claimed window was on our side of the network; the provider answered whenever our requests reached it");
   } else if (claim.breach === "freshness") {
     breached = !a.freshness.met;
