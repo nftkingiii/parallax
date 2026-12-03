@@ -14,7 +14,7 @@
     "claims": "tsx src/assure.ts claims claims/*.json"
   },
   "dependencies": {
-    "tsx": "4.19.0",
+    "tsx": "4.23.15",
     "viem": "2.21.0"
   }
 }
