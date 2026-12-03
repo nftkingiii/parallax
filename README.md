@@ -69,7 +69,7 @@ Node 22+.
 
 ```bash
 npm install
-npm test                                   # 18 tests (node:test via tsx), on recorded real rounds and signals
+npm test                                   # 28 tests (node:test via tsx), on recorded real rounds and signals
 npx tsx src/cli.ts once                    # free: probe, score, report
 npx tsx src/cli.ts once --buy              # plus Telegraph checks (needs PARALLAX_SIGNER_KEY)
 npx tsx src/cli.ts watch --every 10 --buy --buy-every 6   # probe every 10 min, buy every 6th cycle (hourly)
@@ -169,6 +169,123 @@ Full receipts and signal hashes are in `runs/spend.json` and each `report.json`.
 
 The escrow wallet is a shared testnet burner, so its ledger balance also moved for reasons other than Parallax. The 17:32 and 17:55 runs match our spend exactly ($0.06, $0.05). At 17:37 the balance dropped $0.15 against our $0.06.
 
+## Service assurance (#44)
+
+Telegraph commercial use case #44: Network Service Assurance & Contract Intelligence. Parallax treats each endpoint as a contracted service. It measures whether the endpoint delivered what a contract would promise, works out the credit owed, and decides service-credit claims with evidence.
+
+**The contracts are ILLUSTRATIVE.** `sla/contracts.json` holds example terms written for this demo, not any provider's real terms. The endpoints measured here are public and keyless: they have no contract and owe nobody credits. Real enterprise RPC contracts differ in targets, in how availability is measured (per request, per minute, per region), in exclusions and in the credit schedule.
+
+Example terms for both classes (EVM and Solana):
+
+| Term | Value |
+|---|---|
+| Monthly fee | $500 (illustrative) |
+| Availability | 99.9% of samples where the head call answered |
+| Freshness | 99% of answered samples within the head-lag limit: Ethereum 3 blocks, Base 50, Solana 150 slots. Lag is measured against the round's median head |
+| Latency | p95 head-call latency at most 1,500 ms (EVM) or 2,000 ms (Solana) |
+| Correctness | no wrong block hash, value or chain id against the provider majority |
+
+Credits, as a share of the monthly fee, capped at 100%:
+
+| Breach | Credit |
+|---|---|
+| Availability below 99.9% | 10% |
+| Availability below 99% | 25% |
+| Availability below 95% | 100% |
+| Freshness below target | 10% |
+| Latency above target | 5% |
+| Each correctness incident | 10% |
+
+**Exclusion:** a call that never reached the provider is ours, not the provider's. That covers a DNS lookup or connection that failed on our side, which Parallax retries once and labels `network`. Such samples are excluded from availability.
+
+```bash
+npm run sla                                   # reports/sla.json + reports/sla.md over every round in runs/
+npm run claims                                # reports/claims.json + reports/claims.md for claims/*.json
+npx tsx src/cli.ts sla | claims <files>       # same, through the main CLI
+```
+
+A claim is a provider, a period, the breach claimed (availability, freshness, latency or correctness), a statement and the credit asked for. Parallax recomputes the measurements for that provider and window only, and returns the verdict:
+
+- **VALID** if the contract was breached, with the credit the schedule supports. This can be less than asked, or more than asked; when it is more, the claim is paid at what was asked.
+- **INVALID** if it was not breached, with the reasons and the evidence either way.
+
+### Results
+
+The measured window runs from 2026-12-02 17:30Z to 2026-12-03 15:08Z, with 22 rounds per chain, all from one machine:
+- 6 rounds on 2 December. The 17:30 one was a free run made before the first commit, added to `runs/`.
+- 15 `watch` rounds, 4 minutes apart, from 14:10 to 15:06 on 3 December.
+- 1 more round at 15:08 on 3 December.
+
+There is a gap overnight. Full output is in `reports/sla.md` and `reports/claims.md`.
+
+| Provider | Availability | Down / excluded | Stale | p95 head ms | Wrong answers | Credit (illustrative) |
+|---|---|---|---|---|---|---|
+| ethereum/llamarpc | 0% | 22 / 0 | - | - | 0 | 100% = $500 |
+| ethereum/cloudflare | 0% | 22 / 0 | - | - | 0 | 100% = $500 |
+| base/1rpc | 68.2% | 7 / 0 | 0/15 | 9,588 | 0 | 100% = $500 |
+| ethereum/1rpc | 77.3% | 5 / 0 | 0/17 | 9,761 | 0 | 100% = $500 |
+| base/meowrpc | 77.3% | 5 / 0 | 1/17 | 1,308 | 0 | 100% = $500 |
+| ethereum/blastapi | 90.9% | 2 / 0 | 0/20 | 829 | 0 | 100% = $500 |
+| ethereum/drpc | 90.9% | 2 / 0 | 0/20 | 459 | 0 | 100% = $500 |
+| solana/tatum | 90.9% | 2 / 0 | 0/20 | 2,598 | 0 | 100% = $500 |
+| ethereum/flashbots | 100% | 0 / 0 | 0/22 | 1,572 | 0 | 5% = $25 (latency) |
+| solana/pocket | 100% | 0 / 0 | 0/22 | 2,415 | 0 | 5% = $25 (latency) |
+| ethereum/publicnode | 100% | 0 / 0 | 0/22 | 1,036 | 0 | 0 |
+| base/base.org | 100% | 0 / 0 | 0/22 | 962 | 0 | 0 |
+| base/drpc | 100% | 0 / 0 | 0/22 | 683 | 0 | 0 |
+| base/publicnode | 100% | 0 / 0 | 0/22 | 1,013 | 0 | 0 |
+| base/tenderly | 100% | 0 / 0 | 0/22 | 1,158 | 0 | 0 |
+| solana/mainnet-beta | 100% | 0 / 1 (our DNS) | 0/21 | 1,286 | 0 | 0 |
+| solana/publicnode | 100% | 0 / 1 (our DNS) | 0/21 | 1,349 | 0 | 0 |
+
+**Totals:**
+- Illustrative credits owed: $4,050 across 17 contracts of $500 a month ($8,500), if this window's performance held for the month.
+- No correctness incidents: no wrong hash, value or chain id in any sample.
+
+**Causes behind the failures** (first and last time seen):
+- **llamarpc:** HTTP 525 "SSL handshake failed" in all 22 samples, 2026-12-02 17:30Z to 2026-12-03 15:08Z.
+- **cloudflare-eth:** JSON-RPC `-32603 Internal error` 9 times (2 December to 3 December 14:58Z), and HTTP 429 "Rate limiting threshold exceeded for the public endpoint" 13 times on 3 December. The 429s came at our rate of about four calls per provider per 4-minute round.
+- **1rpc:**
+  - Base: 7 timeouts (no reply in 10 s).
+  - Ethereum: 2 timeouts, 2 HTTP 502 "Bad gateway" and 1 HTTP 429.
+  - Not counted in availability: other calls (not the head) answered HTTP 410 "This endpoint has been discontinued." on 2 December. See the limits below.
+- **meowrpc:** HTTP 429 "Too Many Requests" 5 times, and a head 68 blocks behind the median at 2026-12-02 17:38Z.
+- **blastapi:** HTTP 429 "exceeded its compute units" twice on 3 December.
+- **drpc:** HTTP 429 "Public endpoint rate limit" twice on 2 December.
+- **tatum:** 10 s timeouts twice on 2 December.
+- **solana/mainnet-beta and solana/publicnode:** one ENOTFOUND each at 2026-12-02 17:31Z. These were excluded as our DNS, not their downtime.
+
+**Claims** (`claims/claims-2026-12.json`; the claimant is an illustrative example customer):
+
+| Claim | Provider, window | Breach claimed | Asked | Verdict | Supported | Why |
+|---|---|---|---|---|---|---|
+| C1 | ethereum/llamarpc, 2-3 Dec | availability | 100% | **VALID** | 100% ($500) | 0% over 22 samples; HTTP 525 SSL handshake failed 22x |
+| C2 | ethereum/cloudflare, 2-3 Dec | availability | 100% | **VALID** | 100% ($500) | 0%; `-32603` 9x, HTTP 429 13x |
+| C3 | solana/mainnet-beta, 17:30-17:31:30 on 2 Dec | availability ("host name did not resolve") | 10% | **INVALID** | 0 | The only failure was ENOTFOUND on our side, excluded. No request that reached the provider failed |
+| C4 | ethereum/publicnode, 2-3 Dec | correctness (wrong hashes) | 10% | **INVALID** | 0 | 0 incidents in 22 samples; its hash matched the majority every time |
+| C5 | base/meowrpc, 17:37-17:40 on 2 Dec | freshness | 10% | **VALID** | 10% ($50) | Head 68 blocks behind the median (limit 50) at 17:38:05Z |
+| C6 | solana/tatum, 2-3 Dec | latency | 25% | **VALID, reduced** | 5% ($25) | p95 2,598 ms against 2,000 ms; the schedule pays 5% for latency, not 25% |
+| C7 | ethereum/blastapi, 2 Dec | availability ("name did not resolve at 17:55") | 10% | **INVALID** | 0 | 100% over 6 samples. The ENOTFOUND at 17:55:12Z hit our `eth_chainId` call while its head call in the same round answered |
+| C8 | ethereum/blastapi, 3 Dec | availability | 10% | **VALID** | 10% ($50) | 87.5% over 16 samples; HTTP 429 "exceeded its compute units" twice. The schedule would support 100%; paid as asked |
+
+C7 and C8 are the same provider on two days: the claim stands or falls on the evidence in its own window.
+
+**Recommended actions from this window:**
+- Take llamarpc and cloudflare-eth out of any production rotation.
+- Treat 1rpc as unreliable (timeouts, 502s, "discontinued" replies).
+- Size around the rate limits of drpc, blastapi and meowrpc, or move to keyed plans.
+- Keep publicnode, base.org and tenderly (Base), and mainnet-beta and pocket (Solana) as the reference set.
+- Before filing any claim, take our own DNS faults out of it.
+
+### Limits of the service assurance
+
+- **Hours, not a month.** The window is about 22 hours long with an overnight gap, made of 22 samples per provider. One failed sample is 4.5% of availability, so a single rate-limited round drops a provider below 95% and into the 100% credit tier. Credits are what the illustrative schedule would owe if the window held for the month, not a monthly measurement.
+- **Single vantage point.** Every sample came from one home Windows machine. Latency includes that path. Our DNS failures are excluded only when Parallax could tell they were ours (labelled `network`). A real assurance service needs at least two regions and should hold a provider responsible only for failures seen from more than one.
+- **Availability is the head call.** A sample counts as up if `eth_getBlockByNumber(latest)` / `getSlot` answered. Failures of other calls (for example 1rpc's HTTP 410 "discontinued" on `eth_call` and `eth_gasPrice` on 2 December) appear in the run reports but not in availability. A per-request success rate would be the next step.
+- **Rate limits count as downtime** at our low request rate. A paid contract would normally exclude requests above the plan's quota.
+- **Illustrative contracts.** The targets, fee and credit schedule are examples. Public endpoints have no contract.
+- **Freshness measured against the median head.** An earlier version measured against the highest head. On 2026-12-03 at 14:27Z, 1rpc's head was read 10 s late, after its slow `eth_chainId` call. It appeared 60 Base blocks ahead and made the other five providers look stale. Lag is now measured against the round's median head, and the probe reads the head first. A test covers this round.
+
 ## Honest limits
 
 - **Testnet Telegraph.** Answers are bought on the Telegraph devnode with Sepolia test USDC. The RPC side is mainnet.
@@ -205,4 +322,8 @@ The escrow wallet is a shared testnet burner, so its ledger balance also moved f
 - `src/quarantine.ts`
 - `src/report.ts`
 - `src/cli.ts`
-- `test/`: 18 tests and the fixtures recorded from these runs. The two HTML signals are truncated to 3,000 characters.
+- `src/sla.ts`, `src/assure.ts`: SLA measurement, credits and claim adjudication.
+- `sla/contracts.json`: the illustrative contracts.
+- `claims/`: the example claims.
+- `reports/`: SLA and claims output.
+- `test/`: 28 tests and the fixtures recorded from these runs. The two HTML signals are truncated to 3,000 characters.

@@ -1,0 +1,795 @@
+[
+ {
+  "chain": "ethereum",
+  "kind": "evm",
+  "startedAt": "2026-12-03T15:02:07.946Z",
+  "wallClockSec": 1796310127,
+  "commonHeight": 26550374,
+  "config": {
+   "staleAfter": 3,
+   "commonLag": 4,
+   "maxAgeSec": 60,
+   "chainIdHex": "0x1"
+  },
+  "providers": [
+   {
+    "provider": "publicnode",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "chainId": {
+     "ok": true,
+     "value": "0x1",
+     "latencyMs": 810,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 26550378,
+      "hash": "0xdc7041a24d1bb364cc37540f49e142b57e5f2b45c33f966778923dda9f84410e",
+      "timestamp": 1796310119
+     },
+     "latencyMs": 680,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "4629353904",
+     "latencyMs": 247,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "45303432516486126"
+      },
+      "latencyMs": 194,
+      "status": 200
+     },
+     "depositContractBalance": {
+      "ok": true,
+      "value": {
+       "value": "94169769976564779326075607"
+      },
+      "latencyMs": 1029,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0x4966adeee1737968ace4f1741ec8da266c1f6f5a86c98bc55fb59e54e0d1f2ea",
+     "latencyMs": 1100,
+     "status": 200
+    }
+   },
+   {
+    "provider": "1rpc",
+    "url": "https://1rpc.io/eth",
+    "chainId": {
+     "ok": true,
+     "value": "0x1",
+     "latencyMs": 9717,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 26550377,
+      "hash": "0x08abe4ec53887aa0d5a013b0c0f0630a7e8c791e8157af9e50b1239f518c9b95",
+      "timestamp": 1796310107
+     },
+     "latencyMs": 854,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": false,
+     "latencyMs": 9484,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32029,\"message\":\"Too Many Requests, Please apply an OnFinality API key or contact us to receive a higher rate limit\"},\"id\":1}"
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "45303432516486126"
+      },
+      "latencyMs": 9716,
+      "status": 200
+     },
+     "depositContractBalance": {
+      "ok": true,
+      "value": {
+       "value": "94169769976564779326075607"
+      },
+      "latencyMs": 614,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0x4966adeee1737968ace4f1741ec8da266c1f6f5a86c98bc55fb59e54e0d1f2ea",
+     "latencyMs": 5187,
+     "status": 200
+    }
+   },
+   {
+    "provider": "drpc",
+    "url": "https://eth.drpc.org",
+    "chainId": {
+     "ok": true,
+     "value": "0x1",
+     "latencyMs": 1001,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 26550378,
+      "hash": "0xdc7041a24d1bb364cc37540f49e142b57e5f2b45c33f966778923dda9f84410e",
+      "timestamp": 1796310119
+     },
+     "latencyMs": 296,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "4629353904",
+     "latencyMs": 208,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "45303432516486126"
+      },
+      "latencyMs": 207,
+      "status": 200
+     },
+     "depositContractBalance": {
+      "ok": false,
+      "latencyMs": 1749,
+      "status": 429,
+      "fault": "rate_limited",
+      "detail": "{\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}"
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0x4966adeee1737968ace4f1741ec8da266c1f6f5a86c98bc55fb59e54e0d1f2ea",
+     "latencyMs": 1196,
+     "status": 200
+    }
+   },
+   {
+    "provider": "flashbots",
+    "url": "https://rpc.flashbots.net",
+    "chainId": {
+     "ok": true,
+     "value": "0x1",
+     "latencyMs": 1587,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 26550378,
+      "hash": "0xdc7041a24d1bb364cc37540f49e142b57e5f2b45c33f966778923dda9f84410e",
+      "timestamp": 1796310119
+     },
+     "latencyMs": 1114,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "4629353904",
+     "latencyMs": 285,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": false,
+      "latencyMs": 4567,
+      "status": 403,
+      "fault": "unsupported",
+      "detail": "-32601 rpc method is not whitelisted"
+     },
+     "depositContractBalance": {
+      "ok": true,
+      "value": {
+       "value": "94169769976564779326075607"
+      },
+      "latencyMs": 733,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0x4966adeee1737968ace4f1741ec8da266c1f6f5a86c98bc55fb59e54e0d1f2ea",
+     "latencyMs": 1455,
+     "status": 200
+    }
+   },
+   {
+    "provider": "blastapi",
+    "url": "https://eth-mainnet.public.blastapi.io",
+    "chainId": {
+     "ok": true,
+     "value": "0x1",
+     "latencyMs": 1285,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 26550378,
+      "hash": "0xdc7041a24d1bb364cc37540f49e142b57e5f2b45c33f966778923dda9f84410e",
+      "timestamp": 1796310119
+     },
+     "latencyMs": 731,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "4629353904",
+     "latencyMs": 325,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "45303432516486126"
+      },
+      "latencyMs": 286,
+      "status": 200
+     },
+     "depositContractBalance": {
+      "ok": true,
+      "value": {
+       "value": "94169769976564779326075607"
+      },
+      "latencyMs": 2604,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0x4966adeee1737968ace4f1741ec8da266c1f6f5a86c98bc55fb59e54e0d1f2ea",
+     "latencyMs": 1157,
+     "status": 200
+    }
+   },
+   {
+    "provider": "llamarpc",
+    "url": "https://eth.llamarpc.com",
+    "chainId": {
+     "ok": false,
+     "latencyMs": 1270,
+     "status": 525,
+     "fault": "http",
+     "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+    },
+    "head": {
+     "ok": false,
+     "latencyMs": 659,
+     "status": 525,
+     "fault": "http",
+     "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+    },
+    "gasPriceWei": {
+     "ok": false,
+     "latencyMs": 253,
+     "status": 525,
+     "fault": "http",
+     "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": false,
+      "latencyMs": 2897,
+      "status": 525,
+      "fault": "http",
+      "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+     },
+     "depositContractBalance": {
+      "ok": false,
+      "latencyMs": 1031,
+      "status": 525,
+      "fault": "http",
+      "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+     }
+    },
+    "common": {
+     "ok": false,
+     "latencyMs": 1164,
+     "status": 525,
+     "fault": "http",
+     "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\""
+    }
+   },
+   {
+    "provider": "cloudflare",
+    "url": "https://cloudflare-eth.com",
+    "chainId": {
+     "ok": false,
+     "latencyMs": 970,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+    },
+    "head": {
+     "ok": false,
+     "latencyMs": 827,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+    },
+    "gasPriceWei": {
+     "ok": false,
+     "latencyMs": 181,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": false,
+      "latencyMs": 1991,
+      "status": 429,
+      "fault": "rate_limited",
+      "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+     },
+     "depositContractBalance": {
+      "ok": false,
+      "latencyMs": 1112,
+      "status": 429,
+      "fault": "rate_limited",
+      "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+     }
+    },
+    "common": {
+     "ok": false,
+     "latencyMs": 963,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi"
+    }
+   }
+  ]
+ },
+ {
+  "chain": "base",
+  "kind": "evm",
+  "startedAt": "2026-12-03T15:02:43.539Z",
+  "wallClockSec": 1796310163,
+  "commonHeight": 65598889,
+  "config": {
+   "staleAfter": 50,
+   "commonLag": 60,
+   "maxAgeSec": 30,
+   "chainIdHex": "0x2105"
+  },
+  "providers": [
+   {
+    "provider": "base.org",
+    "url": "https://mainnet.base.org",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 575,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598949,
+      "hash": "0x4d1bebdb289d2e4f3cd85fc22f5e9e6b248177719a4ae272dc904d30a692aa40",
+      "timestamp": 1796310165
+     },
+     "latencyMs": 618,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "14072236",
+     "latencyMs": 240,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "4241419576463981"
+      },
+      "latencyMs": 275,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 716,
+     "status": 200
+    }
+   },
+   {
+    "provider": "publicnode",
+    "url": "https://base-rpc.publicnode.com",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 794,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598950,
+      "hash": "0xd2ddf9f22bb2fdb8e5eb96be8d76025348321b8c2415043187443c21cfa1637f",
+      "timestamp": 1796310165
+     },
+     "latencyMs": 664,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "14124388",
+     "latencyMs": 210,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "4241419576463981"
+      },
+      "latencyMs": 229,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 636,
+     "status": 200
+    }
+   },
+   {
+    "provider": "drpc",
+    "url": "https://base.drpc.org",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 601,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598948,
+      "hash": "0xee92a7e55116cdc992b050a3f4137a2a825c687b2d29a6d8af2d918af3b79c3e",
+      "timestamp": 1796310165
+     },
+     "latencyMs": 239,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "14051120",
+     "latencyMs": 245,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "4241419576463981"
+      },
+      "latencyMs": 216,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 665,
+     "status": 200
+    }
+   },
+   {
+    "provider": "1rpc",
+    "url": "https://1rpc.io/base",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 312,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598946,
+      "hash": "0xb78e940ba72fa25dfd5c58a9ed1db62e0a29191bd710e298f10a66bfa4f97607",
+      "timestamp": 1796310164
+     },
+     "latencyMs": 774,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "14114324",
+     "latencyMs": 8596,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "4241419576463981"
+      },
+      "latencyMs": 2253,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 8740,
+     "status": 200
+    }
+   },
+   {
+    "provider": "meowrpc",
+    "url": "https://base.meowrpc.com",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 937,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598952,
+      "hash": "0xfde78275868a8bd2aca2acac97276bc408f850a67e606736952779fc9c20b184",
+      "timestamp": 1796310166
+     },
+     "latencyMs": 868,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": false,
+     "latencyMs": 200,
+     "status": 429,
+     "fault": "rate_limited",
+     "detail": "Too Many Requests"
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": false,
+      "latencyMs": 214,
+      "status": 429,
+      "fault": "rate_limited",
+      "detail": "Too Many Requests"
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 792,
+     "status": 200
+    }
+   },
+   {
+    "provider": "tenderly",
+    "url": "https://base.gateway.tenderly.co",
+    "chainId": {
+     "ok": true,
+     "value": "0x2105",
+     "latencyMs": 868,
+     "status": 200
+    },
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 65598950,
+      "hash": "0xd2ddf9f22bb2fdb8e5eb96be8d76025348321b8c2415043187443c21cfa1637f",
+      "timestamp": 1796310165
+     },
+     "latencyMs": 690,
+     "status": 200
+    },
+    "gasPriceWei": {
+     "ok": true,
+     "value": "14124388",
+     "latencyMs": 203,
+     "status": 200
+    },
+    "reads": {
+     "usdcTotalSupply": {
+      "ok": true,
+      "value": {
+       "value": "4241419576463981"
+      },
+      "latencyMs": 171,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "0xf0bd48c3741a1da4c406301fc26371f697a8b9dce17a4ef2914eee3e96815e06",
+     "latencyMs": 618,
+     "status": 200
+    }
+   }
+  ]
+ },
+ {
+  "chain": "solana",
+  "kind": "solana",
+  "startedAt": "2026-12-03T15:03:04.221Z",
+  "wallClockSec": 1796310184,
+  "commonHeight": 477014046,
+  "config": {
+   "staleAfter": 150,
+   "commonLag": 120,
+   "maxAgeSec": 90
+  },
+  "providers": [
+   {
+    "provider": "mainnet-beta",
+    "url": "https://api.mainnet-beta.solana.com",
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 477014164,
+      "timestamp": 1796310183
+     },
+     "latencyMs": 764,
+     "status": 200
+    },
+    "reads": {
+     "tokenProgramLamports": {
+      "ok": true,
+      "value": {
+       "value": "240230698",
+       "slot": 477014179
+      },
+      "latencyMs": 329,
+      "status": 200
+     },
+     "usdcSupply": {
+      "ok": true,
+      "value": {
+       "value": "7840898192297403",
+       "slot": 477014180
+      },
+      "latencyMs": 199,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "DY7QRrBPExyUEN71RR3QL8YZKF7EiZtCJGwBNh5baY1B",
+     "latencyMs": 257,
+     "status": 200
+    }
+   },
+   {
+    "provider": "publicnode",
+    "url": "https://solana-rpc.publicnode.com",
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 477014167,
+      "timestamp": 1796310184
+     },
+     "latencyMs": 1349,
+     "status": 200
+    },
+    "reads": {
+     "tokenProgramLamports": {
+      "ok": true,
+      "value": {
+       "value": "240230698",
+       "slot": 477014178
+      },
+      "latencyMs": 349,
+      "status": 200
+     },
+     "usdcSupply": {
+      "ok": false,
+      "latencyMs": 202,
+      "status": 403,
+      "fault": "unsupported",
+      "detail": "-32602 Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "DY7QRrBPExyUEN71RR3QL8YZKF7EiZtCJGwBNh5baY1B",
+     "latencyMs": 244,
+     "status": 200
+    }
+   },
+   {
+    "provider": "pocket",
+    "url": "https://solana.api.pocket.network",
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 477014166,
+      "timestamp": 1796310184
+     },
+     "latencyMs": 1507,
+     "status": 200
+    },
+    "reads": {
+     "tokenProgramLamports": {
+      "ok": true,
+      "value": {
+       "value": "240230698",
+       "slot": 477014178
+      },
+      "latencyMs": 353,
+      "status": 200
+     },
+     "usdcSupply": {
+      "ok": true,
+      "value": {
+       "value": "7840898192297403",
+       "slot": 477014180
+      },
+      "latencyMs": 821,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "DY7QRrBPExyUEN71RR3QL8YZKF7EiZtCJGwBNh5baY1B",
+     "latencyMs": 263,
+     "status": 200
+    }
+   },
+   {
+    "provider": "tatum",
+    "url": "https://solana-mainnet.gateway.tatum.io",
+    "head": {
+     "ok": true,
+     "value": {
+      "height": 477014167,
+      "timestamp": 1796310184
+     },
+     "latencyMs": 1369,
+     "status": 200
+    },
+    "reads": {
+     "tokenProgramLamports": {
+      "ok": false,
+      "latencyMs": 300,
+      "status": 200,
+      "fault": "unsupported",
+      "detail": "-16401 Method 'getBalance' is available for paid plans only. To access this feature, please upgrade your subscription at https://co.tatum.io/upgrade."
+     },
+     "usdcSupply": {
+      "ok": true,
+      "value": {
+       "value": "7840898192297403",
+       "slot": 477014180
+      },
+      "latencyMs": 227,
+      "status": 200
+     }
+    },
+    "common": {
+     "ok": true,
+     "value": "DY7QRrBPExyUEN71RR3QL8YZKF7EiZtCJGwBNh5baY1B",
+     "latencyMs": 232,
+     "status": 200
+    }
+   }
+  ]
+ }
+]

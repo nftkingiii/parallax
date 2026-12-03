@@ -3,7 +3,10 @@
     "id": "C1-llamarpc-availability",
     "claimant": "example customer (illustrative)",
     "provider": "ethereum/llamarpc",
-    "period": { "from": "2026-12-02T00:00:00Z", "to": "2026-12-03T23:59:59Z" },
+    "period": {
+      "from": "2026-12-02T00:00:00Z",
+      "to": "2026-12-03T23:59:59Z"
+    },
     "breach": "availability",
     "statement": "eth.llamarpc.com returned errors instead of blocks for the whole period.",
     "claimedCreditPct": 100
@@ -12,7 +15,10 @@
     "id": "C2-cloudflare-availability",
     "claimant": "example customer (illustrative)",
     "provider": "ethereum/cloudflare",
-    "period": { "from": "2026-12-02T00:00:00Z", "to": "2026-12-03T23:59:59Z" },
+    "period": {
+      "from": "2026-12-02T00:00:00Z",
+      "to": "2026-12-03T23:59:59Z"
+    },
     "breach": "availability",
     "statement": "cloudflare-eth.com failed every request.",
     "claimedCreditPct": 100
@@ -21,7 +27,10 @@
     "id": "C3-solana-dns-outage",
     "claimant": "example customer (illustrative)",
     "provider": "solana/mainnet-beta",
-    "period": { "from": "2026-12-02T17:30:00Z", "to": "2026-12-02T17:31:30Z" },
+    "period": {
+      "from": "2026-12-02T17:30:00Z",
+      "to": "2026-12-02T17:31:30Z"
+    },
     "breach": "availability",
     "statement": "api.mainnet-beta.solana.com was unreachable at 17:30 UTC: the host name did not resolve.",
     "claimedCreditPct": 10
@@ -30,7 +39,10 @@
     "id": "C4-publicnode-wrong-hash",
     "claimant": "example customer (illustrative)",
     "provider": "ethereum/publicnode",
-    "period": { "from": "2026-12-02T00:00:00Z", "to": "2026-12-03T23:59:59Z" },
+    "period": {
+      "from": "2026-12-02T00:00:00Z",
+      "to": "2026-12-03T23:59:59Z"
+    },
     "breach": "correctness",
     "statement": "ethereum-rpc.publicnode.com served block hashes that disagreed with other providers.",
     "claimedCreditPct": 10
@@ -39,7 +51,10 @@
     "id": "C5-meowrpc-stale-head",
     "claimant": "example customer (illustrative)",
     "provider": "base/meowrpc",
-    "period": { "from": "2026-12-02T17:37:00Z", "to": "2026-12-02T17:40:00Z" },
+    "period": {
+      "from": "2026-12-02T17:37:00Z",
+      "to": "2026-12-02T17:40:00Z"
+    },
     "breach": "freshness",
     "statement": "base.meowrpc.com served a head well behind the chain during the 17:37 UTC check.",
     "claimedCreditPct": 10
@@ -48,7 +63,10 @@
     "id": "C6-tatum-latency-overclaim",
     "claimant": "example customer (illustrative)",
     "provider": "solana/tatum",
-    "period": { "from": "2026-12-02T00:00:00Z", "to": "2026-12-03T23:59:59Z" },
+    "period": {
+      "from": "2026-12-02T00:00:00Z",
+      "to": "2026-12-03T23:59:59Z"
+    },
     "breach": "latency",
     "statement": "solana-mainnet.gateway.tatum.io was too slow; we claim a quarter of the fee.",
     "claimedCreditPct": 25
@@ -57,9 +75,24 @@
     "id": "C7-blastapi-availability",
     "claimant": "example customer (illustrative)",
     "provider": "ethereum/blastapi",
-    "period": { "from": "2026-12-02T00:00:00Z", "to": "2026-12-03T23:59:59Z" },
+    "period": {
+      "from": "2026-12-02T00:00:00Z",
+      "to": "2026-12-02T23:59:59Z"
+    },
     "breach": "availability",
     "statement": "eth-mainnet.public.blastapi.io was down; at 17:55 UTC on 2 December its name did not resolve.",
+    "claimedCreditPct": 10
+  },
+  {
+    "id": "C8-blastapi-availability-dec3",
+    "claimant": "example customer (illustrative)",
+    "provider": "ethereum/blastapi",
+    "period": {
+      "from": "2026-12-03T00:00:00Z",
+      "to": "2026-12-03T23:59:59Z"
+    },
+    "breach": "availability",
+    "statement": "eth-mainnet.public.blastapi.io refused our requests during the 3 December window.",
     "claimedCreditPct": 10
   }
 ]

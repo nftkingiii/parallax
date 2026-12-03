@@ -57,13 +57,12 @@ export function samplesOf(rounds: ChainRound[], excluded: (chain: string) => str
   const out: Sample[] = [];
   for (const r of rounds) {
     const score = scoreRound(r);
-    const best = score.bestHead;
     for (const o of r.providers) {
       const others: [string, any][] = [["eth_chainId", o.chainId], ["gas price", o.gasPriceWei], ["block at common height", o.common], ...Object.entries(o.reads)];
       const ourSide = others.filter(([, c]) => c && !c.ok && c.fault === "network").map(([n, c]) => `${n}: ${c.detail}`);
       const incidents = score.discrepancies.filter((d) => d.provider === o.provider && d.severity === "critical");
       if (o.head.ok) {
-        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: true, lag: best! - o.head.value!.height, latencyMs: o.head.latencyMs, incidents, ourSide });
+        out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: true, lag: score.providers.find((p) => p.provider === o.provider)?.lag ?? 0, latencyMs: o.head.latencyMs, incidents, ourSide });
       } else {
         const ex = excluded(r.chain).includes(o.head.fault ?? "");
         out.push({ at: r.startedAt, chain: r.chain, provider: o.provider, up: ex ? null : false, fault: o.head.fault, status: o.head.status, detail: o.head.detail, incidents, ourSide });
@@ -174,7 +173,7 @@ export function assess(samples: Sample[], chain: string, provider: string, contr
     evidence: {
       down: evidence(down, failSignature),
       excluded: evidence(excluded, (s) => `${failSignature(s)} (our side: excluded)`),
-      stale: evidence(stale, (s) => `head ${s.lag} blocks behind the best (limit ${maxLag})`),
+      stale: evidence(stale, (s) => `head ${s.lag} blocks behind the median head (limit ${maxLag})`),
       incidents: evidence(
         incidents.map((x) => ({ ...x, fault: `${x.d.kind} on ${x.d.what}: ${JSON.stringify(x.d.evidence).slice(0, 120)}` })),
         (s) => s.fault ?? null,
@@ -237,7 +236,9 @@ export function adjudicate(claim: Claim, rounds: ChainRound[], contracts: Contra
     credit = a.credit.availabilityPct;
     ev = [...a.evidence.down, ...a.evidence.excluded];
     reasons.push(
-      `measured availability ${a.availability.pct ?? "n/a"}% over ${a.availability.up + a.availability.down} counted samples (${a.availability.down} down), target ${a.availability.targetPct}%`,
+      a.availability.pct === null
+        ? `availability not measurable in this window: no request reached the provider (target ${a.availability.targetPct}%)`
+        : `measured availability ${a.availability.pct}% over ${a.availability.up + a.availability.down} counted samples (${a.availability.down} down), target ${a.availability.targetPct}%`,
     );
     if (a.availability.excluded) reasons.push(`${a.availability.excluded} sample(s) excluded: the call never reached the provider (${c.exclusions.faults.join(", ")} on our side), so they are not provider downtime`);
     const mine = samples.filter((x) => x.provider === provider && x.up === true && x.ourSide.length);

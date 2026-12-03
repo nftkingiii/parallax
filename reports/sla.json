@@ -1,0 +1,1096 @@
+{
+ "schema": "parallax-sla/1",
+ "from": "2026-12-02T17:30:43.945Z",
+ "to": "2026-12-03T15:09:05.655Z",
+ "rounds": 66,
+ "notice": "Contract terms are ILLUSTRATIVE examples written for this demo, not any provider's real terms. The measured endpoints are public and keyless: they have no contract and owe no credits.",
+ "contracts": {
+  "_notice": "ILLUSTRATIVE contract terms written for this demo. They are not any provider's real terms. The public, keyless endpoints Parallax measures have no contract and owe no credits; real enterprise RPC contracts differ in targets, measurement method, exclusions and credit schedule.",
+  "classes": {
+   "evm-rpc-standard": {
+    "label": "Illustrative standard plan for an EVM JSON-RPC endpoint",
+    "chains": [
+     "ethereum",
+     "base"
+    ],
+    "monthlyFeeUsd": 500,
+    "availabilityTargetPct": 99.9,
+    "freshness": {
+     "maxLagBlocks": {
+      "ethereum": 3,
+      "base": 50
+     },
+     "targetPct": 99
+    },
+    "latencyP95TargetMs": 1500,
+    "correctness": "no block hash, value or chain-id answer that differs from the provider majority",
+    "credits": {
+     "availability": [
+      {
+       "belowPct": 99.9,
+       "creditPct": 10
+      },
+      {
+       "belowPct": 99,
+       "creditPct": 25
+      },
+      {
+       "belowPct": 95,
+       "creditPct": 100
+      }
+     ],
+     "freshnessBelowTarget": 10,
+     "latencyAboveTarget": 5,
+     "perCorrectnessIncident": 10,
+     "capPct": 100
+    },
+    "exclusions": {
+     "faults": [
+      "network"
+     ],
+     "why": "A call that never reached the provider (DNS lookup or connection failed on our side) is a customer-side failure, not downtime. Parallax retries it once and labels it 'network'."
+    }
+   },
+   "solana-rpc-standard": {
+    "label": "Illustrative standard plan for a Solana JSON-RPC endpoint",
+    "chains": [
+     "solana"
+    ],
+    "monthlyFeeUsd": 500,
+    "availabilityTargetPct": 99.9,
+    "freshness": {
+     "maxLagBlocks": {
+      "solana": 150
+     },
+     "targetPct": 99
+    },
+    "latencyP95TargetMs": 2000,
+    "correctness": "no block hash or value answer that differs from the provider majority",
+    "credits": {
+     "availability": [
+      {
+       "belowPct": 99.9,
+       "creditPct": 10
+      },
+      {
+       "belowPct": 99,
+       "creditPct": 25
+      },
+      {
+       "belowPct": 95,
+       "creditPct": 100
+      }
+     ],
+     "freshnessBelowTarget": 10,
+     "latencyAboveTarget": 5,
+     "perCorrectnessIncident": 10,
+     "capPct": 100
+    },
+    "exclusions": {
+     "faults": [
+      "network"
+     ],
+     "why": "A call that never reached the provider (DNS lookup or connection failed on our side) is a customer-side failure, not downtime."
+    }
+   }
+  }
+ },
+ "providers": [
+  {
+   "key": "ethereum/publicnode",
+   "chain": "ethereum",
+   "provider": "publicnode",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 1036,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/1rpc",
+   "chain": "ethereum",
+   "provider": "1rpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 17,
+    "down": 5,
+    "excluded": 0,
+    "pct": 77.273,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 17,
+    "freshPct": 100,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 2
+   },
+   "latency": {
+    "p95Ms": 9761,
+    "targetMs": 1500,
+    "met": false
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 5,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "timeout: no reply in 10000 ms",
+      "count": 2,
+      "first": "2026-12-03T14:26:07.810Z",
+      "last": "2026-12-03T14:34:07.833Z"
+     },
+     {
+      "what": "http HTTP 502: Error 502: Bad gateway",
+      "count": 2,
+      "first": "2026-12-03T14:54:07.913Z",
+      "last": "2026-12-03T14:58:07.918Z"
+     },
+     {
+      "what": "rate_limited HTTP 429: {\"jsonrpc\": \"2.0\", \"id\": null, \"error\": {\"code\": -32005, \"message\": \"Rate limit exceeded o",
+      "count": 1,
+      "first": "2026-12-03T14:30:07.825Z",
+      "last": "2026-12-03T14:30:07.825Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/drpc",
+   "chain": "ethereum",
+   "provider": "drpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 20,
+    "down": 2,
+    "excluded": 0,
+    "pct": 90.909,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 20,
+    "freshPct": 100,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 459,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "rate_limited HTTP 429: {\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please",
+      "count": 2,
+      "first": "2026-12-02T17:55:12.397Z",
+      "last": "2026-12-02T17:57:34.815Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/flashbots",
+   "chain": "ethereum",
+   "provider": "flashbots",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 1572,
+    "targetMs": 1500,
+    "met": false
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 5,
+    "correctnessPct": 0,
+    "totalPct": 5,
+    "usd": 25,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/blastapi",
+   "chain": "ethereum",
+   "provider": "blastapi",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 20,
+    "down": 2,
+    "excluded": 0,
+    "pct": 90.909,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 20,
+    "freshPct": 100,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 829,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "rate_limited HTTP 429: {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":429,\"message\":\"Your app has exceeded its compute u",
+      "count": 2,
+      "first": "2026-12-03T14:34:07.833Z",
+      "last": "2026-12-03T14:58:07.918Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/llamarpc",
+   "chain": "ethereum",
+   "provider": "llamarpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 0,
+    "down": 22,
+    "excluded": 0,
+    "pct": 0,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 0,
+    "freshPct": null,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": null
+   },
+   "latency": {
+    "p95Ms": null,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "http HTTP 525: Error 525: SSL handshake failed",
+      "count": 22,
+      "first": "2026-12-02T17:30:43.945Z",
+      "last": "2026-12-03T15:08:11.530Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "ethereum/cloudflare",
+   "chain": "ethereum",
+   "provider": "cloudflare",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:43.945Z",
+    "to": "2026-12-03T15:08:11.530Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 0,
+    "down": 22,
+    "excluded": 0,
+    "pct": 0,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 0,
+    "freshPct": null,
+    "maxLagBlocks": 3,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": null
+   },
+   "latency": {
+    "p95Ms": null,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "rate_limited HTTP 429: Rate limiting threshold exceeded for the public endpoint, please wait before running more ",
+      "count": 13,
+      "first": "2026-12-03T14:10:07.761Z",
+      "last": "2026-12-03T15:08:11.530Z"
+     },
+     {
+      "what": "rpc_error HTTP 200: -32603 Internal error",
+      "count": 9,
+      "first": "2026-12-02T17:30:43.945Z",
+      "last": "2026-12-03T14:58:07.918Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/base.org",
+   "chain": "base",
+   "provider": "base.org",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 2
+   },
+   "latency": {
+    "p95Ms": 962,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/publicnode",
+   "chain": "base",
+   "provider": "publicnode",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 3
+   },
+   "latency": {
+    "p95Ms": 1013,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/drpc",
+   "chain": "base",
+   "provider": "drpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 15
+   },
+   "latency": {
+    "p95Ms": 683,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/1rpc",
+   "chain": "base",
+   "provider": "1rpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 15,
+    "down": 7,
+    "excluded": 0,
+    "pct": 68.182,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 15,
+    "freshPct": 100,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 18
+   },
+   "latency": {
+    "p95Ms": 9588,
+    "targetMs": 1500,
+    "met": false
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 5,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "timeout: no reply in 10000 ms",
+      "count": 7,
+      "first": "2026-12-03T14:10:39.103Z",
+      "last": "2026-12-03T14:58:31.727Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/meowrpc",
+   "chain": "base",
+   "provider": "meowrpc",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 17,
+    "down": 5,
+    "excluded": 0,
+    "pct": 77.273,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 1,
+    "of": 17,
+    "freshPct": 94.118,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": false,
+    "worstLag": 68
+   },
+   "latency": {
+    "p95Ms": 1308,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 10,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "rate_limited HTTP 429: Too Many Requests",
+      "count": 5,
+      "first": "2026-12-02T17:30:53.484Z",
+      "last": "2026-12-03T14:50:16.360Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [
+     {
+      "what": "head 68 blocks behind the median head (limit 50)",
+      "count": 1,
+      "first": "2026-12-02T17:38:05.329Z",
+      "last": "2026-12-02T17:38:05.329Z"
+     }
+    ],
+    "incidents": []
+   }
+  },
+  {
+   "key": "base/tenderly",
+   "chain": "base",
+   "provider": "tenderly",
+   "contractClass": "evm-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:30:53.484Z",
+    "to": "2026-12-03T15:08:46.542Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 50,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 1
+   },
+   "latency": {
+    "p95Ms": 1158,
+    "targetMs": 1500,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "solana/mainnet-beta",
+   "chain": "solana",
+   "provider": "mainnet-beta",
+   "contractClass": "solana-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:31:00.234Z",
+    "to": "2026-12-03T15:09:05.655Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 21,
+    "down": 0,
+    "excluded": 1,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 21,
+    "freshPct": 100,
+    "maxLagBlocks": 150,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 3
+   },
+   "latency": {
+    "p95Ms": 1286,
+    "targetMs": 2000,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [
+     {
+      "what": "network: ENOTFOUND (our side: excluded)",
+      "count": 1,
+      "first": "2026-12-02T17:31:00.234Z",
+      "last": "2026-12-02T17:31:00.234Z"
+     }
+    ],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "solana/publicnode",
+   "chain": "solana",
+   "provider": "publicnode",
+   "contractClass": "solana-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:31:00.234Z",
+    "to": "2026-12-03T15:09:05.655Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 21,
+    "down": 0,
+    "excluded": 1,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 21,
+    "freshPct": 100,
+    "maxLagBlocks": 150,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 5
+   },
+   "latency": {
+    "p95Ms": 1349,
+    "targetMs": 2000,
+    "met": true
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 0,
+    "correctnessPct": 0,
+    "totalPct": 0,
+    "usd": 0,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [
+     {
+      "what": "network: ENOTFOUND (our side: excluded)",
+      "count": 1,
+      "first": "2026-12-02T17:31:00.234Z",
+      "last": "2026-12-02T17:31:00.234Z"
+     }
+    ],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "solana/pocket",
+   "chain": "solana",
+   "provider": "pocket",
+   "contractClass": "solana-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:31:00.234Z",
+    "to": "2026-12-03T15:09:05.655Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 22,
+    "down": 0,
+    "excluded": 0,
+    "pct": 100,
+    "targetPct": 99.9,
+    "met": true
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 22,
+    "freshPct": 100,
+    "maxLagBlocks": 150,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 2415,
+    "targetMs": 2000,
+    "met": false
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 0,
+    "freshnessPct": 0,
+    "latencyPct": 5,
+    "correctnessPct": 0,
+    "totalPct": 5,
+    "usd": 25,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "met 99.9%",
+   "evidence": {
+    "down": [],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  },
+  {
+   "key": "solana/tatum",
+   "chain": "solana",
+   "provider": "tatum",
+   "contractClass": "solana-rpc-standard",
+   "window": {
+    "from": "2026-12-02T17:31:00.234Z",
+    "to": "2026-12-03T15:09:05.655Z",
+    "samples": 22
+   },
+   "availability": {
+    "up": 20,
+    "down": 2,
+    "excluded": 0,
+    "pct": 90.909,
+    "targetPct": 99.9,
+    "met": false
+   },
+   "freshness": {
+    "breaches": 0,
+    "of": 20,
+    "freshPct": 100,
+    "maxLagBlocks": 150,
+    "targetPct": 99,
+    "met": true,
+    "worstLag": 0
+   },
+   "latency": {
+    "p95Ms": 2598,
+    "targetMs": 2000,
+    "met": false
+   },
+   "correctness": {
+    "incidents": 0,
+    "met": true
+   },
+   "credit": {
+    "availabilityPct": 100,
+    "freshnessPct": 0,
+    "latencyPct": 5,
+    "correctnessPct": 0,
+    "totalPct": 100,
+    "usd": 500,
+    "monthlyFeeUsd": 500
+   },
+   "tier": "below 95%",
+   "evidence": {
+    "down": [
+     {
+      "what": "timeout: no reply in 10000 ms",
+      "count": 2,
+      "first": "2026-12-02T17:55:26.916Z",
+      "last": "2026-12-02T17:57:44.250Z"
+     }
+    ],
+    "excluded": [],
+    "stale": [],
+    "incidents": []
+   }
+  }
+ ]
+}

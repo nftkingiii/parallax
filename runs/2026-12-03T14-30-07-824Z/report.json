@@ -1,0 +1,507 @@
+{
+ "schema": "parallax/1",
+ "runId": "2026-12-03T14-30-07-824Z",
+ "startedAt": "2026-12-03T14:30:07.824Z",
+ "finishedAt": "2026-12-03T14:31:06.873Z",
+ "vantage": "local machine",
+ "chains": [
+  {
+   "chain": "ethereum",
+   "startedAt": "2026-12-03T14:30:07.825Z",
+   "commonHeight": 26550215,
+   "bestHead": 26550219,
+   "majorityHash": "0x2ba63dd470200cb2feeedf69584c1e30f524cdee14bacfba29c37c9801987489",
+   "majorityReads": {
+    "usdcTotalSupply": "45360565406018776",
+    "depositContractBalance": "94169477552012779326075607"
+   },
+   "providers": [
+    {
+     "provider": "publicnode",
+     "url": "https://ethereum-rpc.publicnode.com",
+     "available": true,
+     "head": 26550219,
+     "lag": 0,
+     "ageSec": 8,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true,
+      "depositContractBalance": true
+     },
+     "latencyMs": 600,
+     "callsOk": 6,
+     "calls": 6,
+     "score": 98,
+     "flags": []
+    },
+    {
+     "provider": "1rpc",
+     "url": "https://1rpc.io/eth",
+     "available": false,
+     "head": null,
+     "lag": null,
+     "ageSec": null,
+     "fresh": false,
+     "hashAgrees": null,
+     "readsAgree": {},
+     "latencyMs": null,
+     "callsOk": 1,
+     "calls": 6,
+     "score": 0,
+     "flags": [
+      "rate_limited"
+     ]
+    },
+    {
+     "provider": "drpc",
+     "url": "https://eth.drpc.org",
+     "available": true,
+     "head": 26550219,
+     "lag": 0,
+     "ageSec": 8,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true,
+      "depositContractBalance": null
+     },
+     "latencyMs": 209,
+     "callsOk": 5,
+     "calls": 6,
+     "score": 95,
+     "flags": [
+      "rate_limited"
+     ]
+    },
+    {
+     "provider": "flashbots",
+     "url": "https://rpc.flashbots.net",
+     "available": true,
+     "head": 26550219,
+     "lag": 0,
+     "ageSec": 8,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": null,
+      "depositContractBalance": true
+     },
+     "latencyMs": 1375,
+     "callsOk": 5,
+     "calls": 6,
+     "score": 87,
+     "flags": [
+      "unsupported"
+     ]
+    },
+    {
+     "provider": "blastapi",
+     "url": "https://eth-mainnet.public.blastapi.io",
+     "available": true,
+     "head": 26550219,
+     "lag": 0,
+     "ageSec": 8,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true,
+      "depositContractBalance": true
+     },
+     "latencyMs": 632,
+     "callsOk": 6,
+     "calls": 6,
+     "score": 98,
+     "flags": []
+    },
+    {
+     "provider": "llamarpc",
+     "url": "https://eth.llamarpc.com",
+     "available": false,
+     "head": null,
+     "lag": null,
+     "ageSec": null,
+     "fresh": false,
+     "hashAgrees": null,
+     "readsAgree": {},
+     "latencyMs": null,
+     "callsOk": 0,
+     "calls": 6,
+     "score": 0,
+     "flags": [
+      "http"
+     ]
+    },
+    {
+     "provider": "cloudflare",
+     "url": "https://cloudflare-eth.com",
+     "available": false,
+     "head": null,
+     "lag": null,
+     "ageSec": null,
+     "fresh": false,
+     "hashAgrees": null,
+     "readsAgree": {},
+     "latencyMs": null,
+     "callsOk": 0,
+     "calls": 6,
+     "score": 0,
+     "flags": [
+      "rate_limited"
+     ]
+    }
+   ],
+   "discrepancies": [
+    {
+     "chain": "ethereum",
+     "provider": "1rpc",
+     "kind": "rate_limited",
+     "severity": "info",
+     "what": "head",
+     "evidence": {
+      "status": 429,
+      "detail": "{\"jsonrpc\": \"2.0\", \"id\": null, \"error\": {\"code\": -32005, \"message\": \"Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at",
+      "latencyMs": 819
+     }
+    },
+    {
+     "chain": "ethereum",
+     "provider": "drpc",
+     "kind": "rate_limited",
+     "severity": "info",
+     "what": "depositContractBalance",
+     "evidence": {
+      "status": 429,
+      "detail": "{\"id\":1,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"You reached Public endpoint rate limit, please upgrade to paid plan\",\"code\":15}}",
+      "latencyMs": 223
+     }
+    },
+    {
+     "chain": "ethereum",
+     "provider": "flashbots",
+     "kind": "unsupported",
+     "severity": "info",
+     "what": "usdcTotalSupply",
+     "evidence": {
+      "status": 403,
+      "detail": "-32601 rpc method is not whitelisted",
+      "latencyMs": 827
+     }
+    },
+    {
+     "chain": "ethereum",
+     "provider": "llamarpc",
+     "kind": "http",
+     "severity": "warn",
+     "what": "head",
+     "evidence": {
+      "status": 525,
+      "detail": "{\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-525/\",\"title\":\"Error 525: SSL handshake failed\"",
+      "latencyMs": 571
+     }
+    },
+    {
+     "chain": "ethereum",
+     "provider": "cloudflare",
+     "kind": "rate_limited",
+     "severity": "info",
+     "what": "head",
+     "evidence": {
+      "status": 429,
+      "detail": "Rate limiting threshold exceeded for the public endpoint, please wait before running more queries. To learn how to create your own Ethereum gateway without limi",
+      "latencyMs": 533
+     }
+    }
+   ]
+  },
+  {
+   "chain": "base",
+   "startedAt": "2026-12-03T14:30:32.993Z",
+   "commonHeight": 65589236,
+   "bestHead": 65589296,
+   "majorityHash": "0x8e6b855d9225019e86a3ee8636a991b7f7475bf1f639776179ab9edab1d6a894",
+   "majorityReads": {
+    "usdcTotalSupply": "4215447976476907"
+   },
+   "providers": [
+    {
+     "provider": "base.org",
+     "url": "https://mainnet.base.org",
+     "available": true,
+     "head": 65589296,
+     "lag": 0,
+     "ageSec": -2,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true
+     },
+     "latencyMs": 671,
+     "callsOk": 5,
+     "calls": 5,
+     "score": 97,
+     "flags": []
+    },
+    {
+     "provider": "publicnode",
+     "url": "https://base-rpc.publicnode.com",
+     "available": true,
+     "head": 65589296,
+     "lag": 0,
+     "ageSec": -2,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true
+     },
+     "latencyMs": 691,
+     "callsOk": 5,
+     "calls": 5,
+     "score": 97,
+     "flags": []
+    },
+    {
+     "provider": "drpc",
+     "url": "https://base.drpc.org",
+     "available": true,
+     "head": 65589281,
+     "lag": 15,
+     "ageSec": 1,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true
+     },
+     "latencyMs": 337,
+     "callsOk": 5,
+     "calls": 5,
+     "score": 95,
+     "flags": []
+    },
+    {
+     "provider": "1rpc",
+     "url": "https://1rpc.io/base",
+     "available": false,
+     "head": null,
+     "lag": null,
+     "ageSec": null,
+     "fresh": false,
+     "hashAgrees": null,
+     "readsAgree": {},
+     "latencyMs": null,
+     "callsOk": 3,
+     "calls": 5,
+     "score": 0,
+     "flags": [
+      "timeout"
+     ]
+    },
+    {
+     "provider": "meowrpc",
+     "url": "https://base.meowrpc.com",
+     "available": true,
+     "head": 65589296,
+     "lag": 0,
+     "ageSec": -2,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": null
+     },
+     "latencyMs": 778,
+     "callsOk": 3,
+     "calls": 5,
+     "score": 85,
+     "flags": [
+      "unsupported",
+      "rate_limited"
+     ]
+    },
+    {
+     "provider": "tenderly",
+     "url": "https://base.gateway.tenderly.co",
+     "available": true,
+     "head": 65589295,
+     "lag": 1,
+     "ageSec": -2,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "usdcTotalSupply": true
+     },
+     "latencyMs": 497,
+     "callsOk": 5,
+     "calls": 5,
+     "score": 98,
+     "flags": []
+    }
+   ],
+   "discrepancies": [
+    {
+     "chain": "base",
+     "provider": "1rpc",
+     "kind": "timeout",
+     "severity": "warn",
+     "what": "head",
+     "evidence": {
+      "detail": "no reply in 10000 ms",
+      "latencyMs": 10009
+     }
+    },
+    {
+     "chain": "base",
+     "provider": "meowrpc",
+     "kind": "unsupported",
+     "severity": "info",
+     "what": "usdcTotalSupply",
+     "evidence": {
+      "status": 200,
+      "detail": "-32000 The method eth_call is not supported.",
+      "latencyMs": 177
+     }
+    },
+    {
+     "chain": "base",
+     "provider": "meowrpc",
+     "kind": "rate_limited",
+     "severity": "info",
+     "what": "gas price",
+     "evidence": {
+      "status": 429,
+      "detail": "Too Many Requests",
+      "latencyMs": 188
+     }
+    }
+   ]
+  },
+  {
+   "chain": "solana",
+   "startedAt": "2026-12-03T14:31:02.431Z",
+   "commonHeight": 477005100,
+   "bestHead": 477005224,
+   "majorityHash": "GzsQ1ocEnFmHSucd6Wd9z3bsVo8rZD4NXb2CmuRV9cG3",
+   "majorityReads": {
+    "tokenProgramLamports": "240230698",
+    "usdcSupply": "7892750217719969"
+   },
+   "providers": [
+    {
+     "provider": "mainnet-beta",
+     "url": "https://api.mainnet-beta.solana.com",
+     "available": true,
+     "head": 477005220,
+     "lag": 4,
+     "ageSec": 0,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "tokenProgramLamports": true,
+      "usdcSupply": true
+     },
+     "latencyMs": 1150,
+     "callsOk": 4,
+     "calls": 4,
+     "score": 93,
+     "flags": []
+    },
+    {
+     "provider": "publicnode",
+     "url": "https://solana-rpc.publicnode.com",
+     "available": true,
+     "head": 477005220,
+     "lag": 4,
+     "ageSec": 0,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "tokenProgramLamports": true,
+      "usdcSupply": null
+     },
+     "latencyMs": 1451,
+     "callsOk": 3,
+     "calls": 4,
+     "score": 85,
+     "flags": [
+      "unsupported"
+     ]
+    },
+    {
+     "provider": "pocket",
+     "url": "https://solana.api.pocket.network",
+     "available": true,
+     "head": 477005224,
+     "lag": 0,
+     "ageSec": -1,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "tokenProgramLamports": true,
+      "usdcSupply": true
+     },
+     "latencyMs": 1890,
+     "callsOk": 4,
+     "calls": 4,
+     "score": 88,
+     "flags": []
+    },
+    {
+     "provider": "tatum",
+     "url": "https://solana-mainnet.gateway.tatum.io",
+     "available": true,
+     "head": 477005221,
+     "lag": 3,
+     "ageSec": 0,
+     "fresh": true,
+     "hashAgrees": true,
+     "readsAgree": {
+      "tokenProgramLamports": null,
+      "usdcSupply": true
+     },
+     "latencyMs": 1149,
+     "callsOk": 3,
+     "calls": 4,
+     "score": 87,
+     "flags": [
+      "unsupported"
+     ]
+    }
+   ],
+   "discrepancies": [
+    {
+     "chain": "solana",
+     "provider": "publicnode",
+     "kind": "unsupported",
+     "severity": "info",
+     "what": "usdcSupply",
+     "evidence": {
+      "status": 403,
+      "detail": "-32602 Indexed requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+      "latencyMs": 260
+     }
+    },
+    {
+     "chain": "solana",
+     "provider": "tatum",
+     "kind": "unsupported",
+     "severity": "info",
+     "what": "tokenProgramLamports",
+     "evidence": {
+      "status": 200,
+      "detail": "-16401 Method 'getBalance' is available for paid plans only. To access this feature, please upgrade your subscription at https://co.tatum.io/upgrade.",
+      "latencyMs": 212
+     }
+    }
+   ]
+  }
+ ],
+ "telegraph": {
+  "enabled": false,
+  "network": "Telegraph devnode, Ethereum Sepolia testnet, test USDC via escrow",
+  "spentThisRunUsd": 0,
+  "spentTotalUsd": 0.17,
+  "totalCapUsd": 0.4,
+  "perAskCapUsd": 0.05,
+  "findings": [],
+  "reason": "run without --buy"
+ }
+}
