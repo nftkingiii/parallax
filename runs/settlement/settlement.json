@@ -1,0 +1,948 @@
+{
+ "at": "2026-12-05T18:32:14.481Z",
+ "quotes": [
+  {
+   "from": "ethereum",
+   "to": "base",
+   "usd": 100,
+   "across": {
+    "feeUsd": 0.012398,
+    "fillSec": 1,
+    "tooLow": false,
+    "maxDeposit": 327520.051193
+   },
+   "lifi": {
+    "tool": "AcrossV4",
+    "receivedUsd": 99.737606,
+    "costUsd": 0.26239400000000046,
+    "aggregatorFeeUsd": 0.2493,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 0.2493,
+      "pct": "0.0025"
+     },
+     {
+      "name": "Relayer fee",
+      "usd": 0.0099,
+      "pct": "0.000100"
+     },
+     {
+      "name": "Relayer gas fee",
+      "usd": 0.0024,
+      "pct": "0.000024"
+     }
+    ],
+    "gasUsd": 0.3226,
+    "sec": 1
+   }
+  },
+  {
+   "from": "ethereum",
+   "to": "base",
+   "usd": 10000,
+   "across": {
+    "feeUsd": 1.002408,
+    "fillSec": 4,
+    "tooLow": false,
+    "maxDeposit": 327520.051193
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 9975,
+    "costUsd": 25,
+    "aggregatorFeeUsd": 24.9268,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 24.9268,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.3933,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "ethereum",
+   "to": "base",
+   "usd": 250000,
+   "across": {
+    "feeUsd": 25.002389,
+    "fillSec": 900,
+    "tooLow": false,
+    "maxDeposit": 327520.051193
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 249375,
+    "costUsd": 625,
+    "aggregatorFeeUsd": 623.1707,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 623.1707,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.3933,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "ethereum",
+   "to": "arbitrum",
+   "usd": 100,
+   "across": {
+    "feeUsd": 0.014754,
+    "fillSec": 1,
+    "tooLow": false,
+    "maxDeposit": 223441.005844
+   },
+   "lifi": {
+    "tool": "AcrossV4",
+    "receivedUsd": 99.735273,
+    "costUsd": 0.2647269999999935,
+    "aggregatorFeeUsd": 0.2493,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 0.2493,
+      "pct": "0.0025"
+     },
+     {
+      "name": "Relayer fee",
+      "usd": 0.0099,
+      "pct": "0.000100"
+     },
+     {
+      "name": "Relayer gas fee",
+      "usd": 0.0047,
+      "pct": "0.000048"
+     }
+    ],
+    "gasUsd": 0.3226,
+    "sec": 1
+   }
+  },
+  {
+   "from": "ethereum",
+   "to": "arbitrum",
+   "usd": 10000,
+   "across": {
+    "feeUsd": 1.004875,
+    "fillSec": 4,
+    "tooLow": false,
+    "maxDeposit": 223441.005844
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 9975,
+    "costUsd": 25,
+    "aggregatorFeeUsd": 24.9268,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 24.9268,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.3933,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "ethereum",
+   "to": "arbitrum",
+   "usd": 250000,
+   "across": {
+    "error": "above available liquidity"
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 249375,
+    "costUsd": 625,
+    "aggregatorFeeUsd": 623.1707,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 623.1707,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.392,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "base",
+   "to": "arbitrum",
+   "usd": 100,
+   "across": {
+    "feeUsd": 0.014814,
+    "fillSec": 1,
+    "tooLow": false,
+    "maxDeposit": 223441.005844
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 99.75,
+    "costUsd": 0.25,
+    "aggregatorFeeUsd": 0.2498,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 0.2498,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.0021,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "base",
+   "to": "arbitrum",
+   "usd": 10000,
+   "across": {
+    "feeUsd": 1.004891,
+    "fillSec": 1,
+    "tooLow": false,
+    "maxDeposit": 223441.005844
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 9975,
+    "costUsd": 25,
+    "aggregatorFeeUsd": 24.9796,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 24.9796,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.0021,
+    "sec": 1080
+   }
+  },
+  {
+   "from": "base",
+   "to": "arbitrum",
+   "usd": 250000,
+   "across": {
+    "error": "above available liquidity"
+   },
+   "lifi": {
+    "tool": "Polymer (Standard)",
+    "receivedUsd": 249375,
+    "costUsd": 625,
+    "aggregatorFeeUsd": 624.491,
+    "fees": [
+     {
+      "name": "LIFI Fixed Fee",
+      "usd": 624.491,
+      "pct": "0.0025"
+     }
+    ],
+    "gasUsd": 0.0021,
+    "sec": 1080
+   }
+  }
+ ],
+ "audited": [
+  {
+   "id": 25834784,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "optimism",
+   "depositTx": "0xbd6d62d7c919960f99f55743e6c8be17fc03f4a5097090e5e26a3ae59157121b",
+   "fillTx": "0x149fa1e51627d7e31ae08b80f32c39bdfa37674b42c3988f58a755609f8bdc52",
+   "refundTx": null,
+   "inputAmount": "376252685",
+   "outputAmount": "376214809",
+   "bridgeFeeUsd": "0.037844545039475241",
+   "depositAt": "2026-12-05T18:32:28.000Z",
+   "fillDeadline": "2026-12-05T20:30:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 376214809 to the recipient on optimism",
+   "fillSec": 3
+  },
+  {
+   "id": 25834782,
+   "status": "filled",
+   "from": "optimism",
+   "to": "arbitrum",
+   "depositTx": "0xc05d40b5103661238c88779478fcb5d65531e8ab8093399df143ac6c4c52a361",
+   "fillTx": "0xcab1e97c4f855228fcdf3b854f8b0ff4843b39d6cefbc90db17ada6e00f46792",
+   "refundTx": null,
+   "inputAmount": "865858",
+   "outputAmount": "865096",
+   "bridgeFeeUsd": "0.404318175786628411",
+   "depositAt": "2026-12-05T18:32:27.000Z",
+   "fillDeadline": "2026-12-05T20:30:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 865096 to the recipient on arbitrum",
+   "fillSec": 0
+  },
+  {
+   "id": 25834772,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "arbitrum",
+   "depositTx": "0xaa3eb089d71d77d55e218d5cb68a744730c0629dc4080129e622daee503ff3d6",
+   "fillTx": "0xc598808795959c8b8546bcdfb28bb62595cfec95b78ef460533a0ce6d5980535",
+   "refundTx": null,
+   "inputAmount": "854649815346993",
+   "outputAmount": "850146159015093",
+   "bridgeFeeUsd": "0.007271143301188365",
+   "depositAt": "2026-12-05T18:31:59.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill paid 850146159015093 wei as native ETH (recipient balance change at block 530530641)",
+   "fillSec": 3
+  },
+  {
+   "id": 25834773,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "base",
+   "depositTx": "0x81a0aeb2bf41b35585dd0ec1e340ecb77e84152028743f5f6068fce0fab93504",
+   "fillTx": "0xaeb02ce5d21c05af01c06844df798e47fe588ca03304089f73b06bb23c6e7366",
+   "refundTx": null,
+   "inputAmount": "10000000",
+   "outputAmount": "10000000",
+   "bridgeFeeUsd": "-0.0039624138446528",
+   "depositAt": "2026-12-05T18:31:59.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 10000000 to the recipient on base",
+   "fillSec": -23
+  },
+  {
+   "id": 25834775,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "base",
+   "depositTx": "0x8833e69c0dbfee74d420b321c532882d4f8644022865b7b79b3a7fb0badd5868",
+   "fillTx": "0xa426818dd4d4d7505e07fb6f13343911fa371d484bcd351267c13f1f8c1f9a47",
+   "refundTx": null,
+   "inputAmount": "2100000000",
+   "outputAmount": "2100000000",
+   "bridgeFeeUsd": "0.0",
+   "depositAt": "2026-12-05T18:31:59.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 2100000000 to the recipient on base",
+   "fillSec": 5
+  },
+  {
+   "id": 25834770,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "ethereum",
+   "depositTx": "0xb296c062c21fbfc2b436ce62c88044f4380b25bac02c2d9c3a56e3e906bec4c4",
+   "fillTx": "0x718c706763dbf062cfcd3b360b6e5164ec0f91b287b257a95fa77a1a9bfdb23c",
+   "refundTx": null,
+   "inputAmount": "124814560000000000",
+   "outputAmount": "124678674670453027",
+   "bridgeFeeUsd": "0.219386567457826352",
+   "depositAt": "2026-12-05T18:31:53.000Z",
+   "fillDeadline": "2026-12-05T20:30:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill paid 124678674670453027 wei as native ETH (recipient balance change at block 26565790)",
+   "fillSec": 30
+  },
+  {
+   "id": 25834767,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "base",
+   "depositTx": "0xe47cdbb04bc2813cbd758694811c38c74465c493da3783d32b2a4e0b4b21f177",
+   "fillTx": "0xeaada0306edff82f04115fcb72c309e56aa04dae369d1437b0c4faf883820e23",
+   "refundTx": null,
+   "inputAmount": "399960000",
+   "outputAmount": "399917569",
+   "bridgeFeeUsd": "0.042395762239148113",
+   "depositAt": "2026-12-05T18:31:41.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 399917569 to the recipient on base",
+   "fillSec": 3
+  },
+  {
+   "id": 25834756,
+   "status": "filled",
+   "from": "optimism",
+   "to": "arbitrum",
+   "depositTx": "0x014a4d60a10c5a42078c3adbe5ee0728ddf045cbbb5e6731b8622080cee0cdac",
+   "fillTx": "0x143141b735514c0cdf1ed21fade1081664393ddcce17489518ac1c60b59cb536",
+   "refundTx": null,
+   "inputAmount": "858897",
+   "outputAmount": "858142",
+   "bridgeFeeUsd": "0.400603966822709253",
+   "depositAt": "2026-12-05T18:30:49.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 858142 to the recipient on arbitrum",
+   "fillSec": 0
+  },
+  {
+   "id": 25834757,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "optimism",
+   "depositTx": "0x5bb03f607439f86db9e6802465af5991f606ffb485301c5e4f39b6ece4d5ee6a",
+   "fillTx": "0x84da1e9ba6327f64ac5e011664b853f1d16797d76c68be99c42aae0fad8e0b07",
+   "refundTx": null,
+   "inputAmount": "375687149",
+   "outputAmount": "375649333",
+   "bridgeFeeUsd": "0.037784594867800077",
+   "depositAt": "2026-12-05T18:30:49.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 375649333 to the recipient on optimism",
+   "fillSec": 4
+  },
+  {
+   "id": 25834754,
+   "status": "filled",
+   "from": "optimism",
+   "to": "arbitrum",
+   "depositTx": "0x7a9ec9feb4c2f14c3a083f66d558962ccfa4d4961213e25b81116aeeca2d5b32",
+   "fillTx": "0xf26895a9deae75e5529d2622e80682ab24f3c08f72100649913ffc80c86b6366",
+   "refundTx": null,
+   "inputAmount": "100000",
+   "outputAmount": "100000",
+   "bridgeFeeUsd": "0.0",
+   "depositAt": "2026-12-05T18:30:43.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 100000 to the recipient on arbitrum",
+   "fillSec": -2
+  },
+  {
+   "id": 1535103,
+   "status": "filled",
+   "from": "base",
+   "to": "ethereum",
+   "depositTx": "0xb5defdb5da83a6b9cadf5882747e02ce9204cea73c0a88bbf7628328bf061d41",
+   "fillTx": "0x2574ab935f20829b0dbbb984e3b2807110a33bcde8ce5c4dc17b30281b53a8e8",
+   "refundTx": null,
+   "inputAmount": "4203564",
+   "outputAmount": "4203018",
+   "bridgeFeeUsd": "0.000546",
+   "depositAt": "2026-12-05T18:30:42.000Z",
+   "fillDeadline": null,
+   "verdict": "fill_amount_not_found",
+   "detail": "no transfer of 4203018 to 0x096801a60775AD089322E8A8db1F374e12C38d79; deposit carries a message/action, funds may route via a handler contract",
+   "fillSec": 17
+  },
+  {
+   "id": 25834747,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "arbitrum",
+   "depositTx": "0x75f547a49e251aad68ec12035d15f4648578aefc91fbeb6e4acd1bf9c623cd3f",
+   "fillTx": "0x5644fc65df7abff3bf964f3922e5b885ff3ffa541c9128895435a7d6981909a2",
+   "refundTx": null,
+   "inputAmount": "422366955",
+   "outputAmount": "422319956",
+   "bridgeFeeUsd": "0.046959968642683938",
+   "depositAt": "2026-12-05T18:30:23.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 422319956 to the recipient on arbitrum",
+   "fillSec": 3
+  },
+  {
+   "id": 25834745,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "optimism",
+   "depositTx": "0x370734ecaeb5b4c9e23be3d9b7b64cdca9c81395f310f2a7475876eba0d1364f",
+   "fillTx": "0xc701a8f0ea902c911eb93817d61028558fab6a713a9eda115f86f584835a7a5c",
+   "refundTx": null,
+   "inputAmount": "375366684",
+   "outputAmount": "375328900",
+   "bridgeFeeUsd": "0.037752621442906656",
+   "depositAt": "2026-12-05T18:30:20.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 375328900 to the recipient on optimism",
+   "fillSec": 5
+  },
+  {
+   "id": 25834744,
+   "status": "filled",
+   "from": "optimism",
+   "to": "arbitrum",
+   "depositTx": "0x29d363c08deaf460ac1fecde11ed1c2d529e3952a97d8eff088c1160ecc433c0",
+   "fillTx": "0x5326e5c6126d65ea8bf5283046fa876fa04b03730b99e0ef325405df87f1772b",
+   "refundTx": null,
+   "inputAmount": "856866",
+   "outputAmount": "856113",
+   "bridgeFeeUsd": "0.399542764261589493",
+   "depositAt": "2026-12-05T18:30:19.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 856113 to the recipient on arbitrum",
+   "fillSec": 0
+  },
+  {
+   "id": 25834740,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "base",
+   "depositTx": "0xada0f2c3ef3943f8b0b2cfa33174d191b04fb59bdcd09198f8b3220b9adaaebb",
+   "fillTx": "0xbf5c5807181fa0ac141a4243c7e15d9bbd28bc71f2ddd456de9581967418014a",
+   "refundTx": null,
+   "inputAmount": "131000000",
+   "outputAmount": "130984580",
+   "bridgeFeeUsd": "0.015407194120517167",
+   "depositAt": "2026-12-05T18:30:11.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 130984580 to the recipient on base",
+   "fillSec": 3
+  },
+  {
+   "id": 25834737,
+   "status": "filled",
+   "from": "base",
+   "to": "arbitrum",
+   "depositTx": "0x040a21208cd28efa29134a9686d095f11d20aa4bca13bd110b8280c9d682d4d5",
+   "fillTx": "0x76f9c747ef4c49fb0b6020a1478c70db21c20beaad61a4c690163d481de4ebc3",
+   "refundTx": null,
+   "inputAmount": "10000000",
+   "outputAmount": "10000000",
+   "bridgeFeeUsd": "0.0",
+   "depositAt": "2026-12-05T18:30:08.000Z",
+   "fillDeadline": "2026-12-05T18:32:06.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 10000000 to the recipient on arbitrum",
+   "fillSec": 0
+  },
+  {
+   "id": 25834736,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "base",
+   "depositTx": "0xa22878c4ee35611c87d8f110c5c80f9b6d4a7fe671d6a7929f0a9369cc00137a",
+   "fillTx": "0x0e38b57f68e2a785d4c68b57744a4b1748adcd96fcf657ce47ab2d52e9a2a771",
+   "refundTx": null,
+   "inputAmount": "10000000",
+   "outputAmount": "10000000",
+   "bridgeFeeUsd": "0.0",
+   "depositAt": "2026-12-05T18:30:05.000Z",
+   "fillDeadline": "2026-12-05T18:32:04.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 10000000 to the recipient on base",
+   "fillSec": 1
+  },
+  {
+   "id": 25834735,
+   "status": "filled",
+   "from": "ethereum",
+   "to": "base",
+   "depositTx": "0x3fa7e2e21441801d994eb7a9dec8ce6e4da0ee41712bc6d8ab90beb4da22afb5",
+   "fillTx": "0xe7fbe0badc98e056bf089e3c664be22ec89837a797d448529652ac3382219b64",
+   "refundTx": null,
+   "inputAmount": "319999680",
+   "outputAmount": "319965361",
+   "bridgeFeeUsd": "0.03429049902866593",
+   "depositAt": "2026-12-05T18:29:59.000Z",
+   "fillDeadline": "2026-12-05T20:59:50.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 319965361 to the recipient on base",
+   "fillSec": 3
+  },
+  {
+   "id": 25834730,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "base",
+   "depositTx": "0x3a92d3a91865a8ba681881de4c1849394c6e0b08f8cf0455750e3b3d995b0d2a",
+   "fillTx": "0x7da5c32b437bdc9cd032b8546b9e2b7ce9885c6c69e94bbaca62e7cb1d2ac732",
+   "refundTx": null,
+   "inputAmount": "3530854",
+   "outputAmount": "3528181",
+   "bridgeFeeUsd": "0.00267078014812856",
+   "depositAt": "2026-12-05T18:29:54.000Z",
+   "fillDeadline": "2026-12-05T20:26:23.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 3528181 to the recipient on base",
+   "fillSec": 2
+  },
+  {
+   "id": 25834727,
+   "status": "filled",
+   "from": "arbitrum",
+   "to": "ethereum",
+   "depositTx": "0xe5baf1e56b94f425f0f5cd985baf015e27ac5db87edc29f176aaa7a62c683e2c",
+   "fillTx": "0x968f1b796c24573da67a2ea68e0b786f78938a8e2ccab07aaf9f7320e07fe902",
+   "refundTx": null,
+   "inputAmount": "99750000",
+   "outputAmount": "99622506",
+   "bridgeFeeUsd": "0.127337601393485123",
+   "depositAt": "2026-12-05T18:29:53.000Z",
+   "fillDeadline": "2026-12-05T20:59:40.000Z",
+   "verdict": "settled_verified",
+   "detail": "fill moved 99622506 to the recipient on ethereum",
+   "fillSec": 6
+  },
+  {
+   "id": 25826499,
+   "status": "refunded",
+   "from": "optimism",
+   "to": "ethereum",
+   "depositTx": "0xa03343766a9fa74aba0ffb5b4b7cb5af1ead4646a1e1d5e8a34e522f650b52a0",
+   "fillTx": null,
+   "refundTx": "0xaf77cd79539b1ccee926b35e200abc5e534a842249aa0e5e3981b0abc52183b3",
+   "inputAmount": "500000000",
+   "outputAmount": "481593503",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T13:24:21.000Z",
+   "fillDeadline": "2026-12-05T15:21:35.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 500000000 reached 0x8d886E7073E49DaCF7CDb1AA0B888948d06A86b1 on optimism (fill deadline was 2.0 h after deposit)"
+  },
+  {
+   "id": 25826244,
+   "status": "refunded",
+   "from": "base",
+   "to": "arbitrum",
+   "depositTx": "0xc3cf5f8fa5c367778fc37a035f06e07725ce2e132f035ded929840037ff5455c",
+   "fillTx": null,
+   "refundTx": "0x506f93cb0758b7c989cca886b651192b10ab33592ea4133dc50bcaca7479635b",
+   "inputAmount": "605000000000000000",
+   "outputAmount": "604950167645250000",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T13:14:04.000Z",
+   "fillDeadline": "2026-12-05T14:33:45.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 605000000000000000 reached 0xF5ee4fCdDE811FF31f6f31A32f299C53402a61DA on base (fill deadline was 1.3 h after deposit)"
+  },
+  {
+   "id": 25824619,
+   "status": "refunded",
+   "from": "arbitrum",
+   "to": "ethereum",
+   "depositTx": "0xf2e93dd9b973deea372aae2d935ab7c4ad3758ce847df5749a712671a29e3995",
+   "fillTx": null,
+   "refundTx": "0xeaede7c413b4729ff693fd1f98fe440aa3967e50d4a15418c7b33a1f998e3fde",
+   "inputAmount": "5631142986",
+   "outputAmount": "5630126111",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T12:23:15.000Z",
+   "fillDeadline": "2026-12-05T14:21:23.000Z",
+   "verdict": "refund_amount_not_found",
+   "detail": "refund transaction has no transfer of 5631142986 to 0x6Cd1b8cFCD2cA2bCdb46A2D96Bd22b92e16Ba427 (saw 7904909089); refunds can be batched and paid in another token"
+  },
+  {
+   "id": 25824609,
+   "status": "refunded",
+   "from": "base",
+   "to": "ethereum",
+   "depositTx": "0x6df21c067e045a38a34918997f53df7fd7797239ff8b5d38fa251767a0801e57",
+   "fillTx": null,
+   "refundTx": "0x506f93cb0758b7c989cca886b651192b10ab33592ea4133dc50bcaca7479635b",
+   "inputAmount": "35811111650600026",
+   "outputAmount": "35485358218361619",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T12:22:57.000Z",
+   "fillDeadline": "2026-12-05T14:21:23.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 35811111650600026 reached 0x3b444D7eD9609651BE287CF8b75309ed4C959d37 on base (fill deadline was 2.0 h after deposit)"
+  },
+  {
+   "id": 25824365,
+   "status": "refunded",
+   "from": "arbitrum",
+   "to": "ethereum",
+   "depositTx": "0xf4ffb3808527ab5fcb442f88638605ae127fbe04db90bf740899f9ae13ef24c2",
+   "fillTx": null,
+   "refundTx": "0xa28a4c798e57decebdcb1a29b34783308ea60b6bc1cbf6fd7475c10ba0cb44ea",
+   "inputAmount": "12850322",
+   "outputAmount": "12229467",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T12:13:31.000Z",
+   "fillDeadline": "2026-12-05T14:09:23.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 12850322 reached 0x2f904618FB7d1949D16f0bFe92e494B3606BFE60 on arbitrum (fill deadline was 1.9 h after deposit)"
+  },
+  {
+   "id": 25821962,
+   "status": "refunded",
+   "from": "optimism",
+   "to": "ethereum",
+   "depositTx": "0x0ae0af78e471be2301a0f1b185a7b7f82e970f5acfe484b6a949521d6233e213",
+   "fillTx": null,
+   "refundTx": "0x49b1c9a8945abf2287dfe78cfbbc4e971bce7c4239a8b577b2f530445d0b4f8a",
+   "inputAmount": "750000000",
+   "outputAmount": "748568127",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T10:35:41.000Z",
+   "fillDeadline": "2026-12-05T12:33:23.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 750000000 reached 0x8d886E7073E49DaCF7CDb1AA0B888948d06A86b1 on optimism (fill deadline was 2.0 h after deposit)"
+  },
+  {
+   "id": 25821809,
+   "status": "refunded",
+   "from": "arbitrum",
+   "to": "ethereum",
+   "depositTx": "0x05d26de9af0696b953f8983a0c9fd93221e34e025122bc51eb9b112770d7f467",
+   "fillTx": null,
+   "refundTx": "0x839d6e0e801feb12b2ff03a1ab8a50cc66b97e552922a45204f1f479fbf69bee",
+   "inputAmount": "331676062521969302",
+   "outputAmount": "331254165352085500",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T10:31:23.000Z",
+   "fillDeadline": "2026-12-05T11:01:07.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 331676062521969302 reached 0x6841fB363ed8954d8bA6c85CaceFFEAa947da189 on arbitrum (fill deadline was 0.5 h after deposit)"
+  },
+  {
+   "id": 25821802,
+   "status": "refunded",
+   "from": "optimism",
+   "to": "ethereum",
+   "depositTx": "0x30287774055acd75335eab6d0d80fe9a0267e50699339ca62aafb067a3fcc27d",
+   "fillTx": null,
+   "refundTx": "0x42c94cdb1a16491dfbaec6e3b4727bfd67bdd4bce12f24e97fd8ffbbc9bb15d3",
+   "inputAmount": "500000000",
+   "outputAmount": "499696480",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T10:31:07.000Z",
+   "fillDeadline": "2026-12-05T12:29:11.000Z",
+   "verdict": "refund_verified",
+   "detail": "refund of 500000000 reached 0x8d886E7073E49DaCF7CDb1AA0B888948d06A86b1 on optimism (fill deadline was 2.0 h after deposit)"
+  },
+  {
+   "id": 25830395,
+   "status": "expired",
+   "from": "ethereum",
+   "to": "arbitrum",
+   "depositTx": "0x9b88cd03c873c21547bbfdf66b1f0f7fd0847dc216f69b6770ac92fdc025dfb0",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "11808000",
+   "outputAmount": "11985309",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T15:46:35.000Z",
+   "fillDeadline": "2026-12-05T17:37:59.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 0.9 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25830284,
+   "status": "expired",
+   "from": "ethereum",
+   "to": "arbitrum",
+   "depositTx": "0xb14566f7572e91b9d996cca66dbe05dd0b6e1f59e498c59cad1fe8e014e43545",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "11808000",
+   "outputAmount": "11985350",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-12-05T15:42:11.000Z",
+   "fillDeadline": "2026-12-05T17:37:59.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 0.9 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390273,
+   "status": "expired",
+   "from": "base",
+   "to": "arbitrum",
+   "depositTx": "0xfc50a14ef775a071682d58602eaf21e64e4a3e450f55c3becadca73dea5abe18",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T21:12:03.000Z",
+   "fillDeadline": "2026-11-18T21:41:59.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 404.9 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390213,
+   "status": "expired",
+   "from": "base",
+   "to": "ethereum",
+   "depositTx": "0x4f065f18daf802d1d8e1917b41ed3567da7daf325ee2813a4facb0287adf7fcc",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T21:08:15.000Z",
+   "fillDeadline": "2026-11-18T21:38:09.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 404.9 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390153,
+   "status": "expired",
+   "from": "base",
+   "to": "ethereum",
+   "depositTx": "0x227664eb222b3d6a16aae21f790503a7eef58edec51e62208307bc27c4b58660",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T21:04:40.000Z",
+   "fillDeadline": "2026-11-18T21:34:33.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 405.0 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390147,
+   "status": "expired",
+   "from": "base",
+   "to": "arbitrum",
+   "depositTx": "0xa73076f678ee5ca8b22cf7f96f4af41c74dbdc4ddbea84e484fa06b77b8e7e3e",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T21:04:22.000Z",
+   "fillDeadline": "2026-11-18T21:34:13.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 405.0 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390077,
+   "status": "expired",
+   "from": "base",
+   "to": "ethereum",
+   "depositTx": "0x69fd2d2df289dc78a52025d570633423d6ea6f4a4b6faef5dee9b04c9f7483fc",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T21:00:42.000Z",
+   "fillDeadline": "2026-11-18T21:30:37.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 405.1 h ago; Across reports no refund transaction"
+  },
+  {
+   "id": 25390005,
+   "status": "expired",
+   "from": "base",
+   "to": "arbitrum",
+   "depositTx": "0xdc9e102ebcfec582ef7d0e1e6cdebdd7e5576f9d931acdc429af1484b6bcf300",
+   "fillTx": null,
+   "refundTx": null,
+   "inputAmount": "0",
+   "outputAmount": "0",
+   "bridgeFeeUsd": null,
+   "depositAt": "2026-11-18T20:56:38.000Z",
+   "fillDeadline": "2026-11-18T21:26:35.000Z",
+   "verdict": "expired_refund_pending",
+   "detail": "no fill; deadline passed 405.1 h ago; Across reports no refund transaction"
+  }
+ ],
+ "telegraph": {
+  "spentUsd": 0.04,
+  "findings": [
+   {
+    "deposit": "0xbd6d62d7c919960f99f55743e6c8be17fc03f4a5097090e5e26a3ae59157121b",
+    "params": {
+     "reference": "0xbd6d62d7c919960f99f55743e6c8be17fc03f4a5097090e5e26a3ae59157121b",
+     "chains": "arbitrum to optimism"
+    },
+    "truth": true,
+    "why": "filled and verified on chain",
+    "attempts": [
+     {
+      "minerId": "4338",
+      "slug": "xchain-lifi-chains",
+      "rank": 1,
+      "paidUsd": 0.01,
+      "receipt": "0x32703e57de2a55f7b537e0484c403c176f48710aa90437ec78573798347b5ea0",
+      "signal": "0x884e73901cd5bb3df9226df6309a163a9a4ab82d2899880a7c9bc71dc0df6cd9",
+      "checkFailure": "answer is about chains=[{\"chainType\":\"EVM\",\"coin\":\"ETH\",\"diamondAddress\":\"0x1231DEB, asked \"arbitrum to optimism\"",
+      "consistent": null,
+      "summary": "",
+      "matches": null
+     },
+     {
+      "minerId": "4699",
+      "rank": 2,
+      "error": "expected a 402 challenge, got 503"
+     }
+    ]
+   },
+   {
+    "deposit": "0xc05d40b5103661238c88779478fcb5d65531e8ab8093399df143ac6c4c52a361",
+    "params": {
+     "reference": "0xc05d40b5103661238c88779478fcb5d65531e8ab8093399df143ac6c4c52a361",
+     "chains": "optimism to arbitrum"
+    },
+    "truth": true,
+    "why": "filled and verified on chain",
+    "attempts": [
+     {
+      "minerId": "4338",
+      "slug": "xchain-lifi-chains",
+      "rank": 1,
+      "paidUsd": 0.01,
+      "receipt": "0xe9f55f3558538cf832723a99eef8f96e25a92ddbb1db0c8898432d67c5f4a8c0",
+      "signal": "0x7c222ea2b453bf84b12e0df113e829dc2e0d0654ef28098fa1d090f56ecbaedd",
+      "checkFailure": "answer is about chains=[{\"chainType\":\"EVM\",\"coin\":\"ETH\",\"diamondAddress\":\"0x1231DEB, asked \"optimism to arbitrum\"",
+      "consistent": null,
+      "summary": "",
+      "matches": null
+     },
+     {
+      "minerId": "4699",
+      "slug": "xchain-beacon-publicnode",
+      "rank": 2,
+      "paidUsd": 0.01,
+      "receipt": "0x59bf5b8d6cffcd69a5be60016529c132c13d0d20a823bfd71f738f0d8d669174",
+      "signal": "0xdb9345031bec756aa4794e1fad1c65ea3a805388c0b318023ca7b712a7a0857d",
+      "checkFailure": "answer leaves chains empty",
+      "consistent": false,
+      "status": null,
+      "summary": "",
+      "matches": false
+     }
+    ]
+   },
+   {
+    "deposit": "0x9b88cd03c873c21547bbfdf66b1f0f7fd0847dc216f69b6770ac92fdc025dfb0",
+    "params": {
+     "reference": "0x9b88cd03c873c21547bbfdf66b1f0f7fd0847dc216f69b6770ac92fdc025dfb0",
+     "chains": "ethereum to arbitrum"
+    },
+    "truth": false,
+    "why": "control: expired, never filled",
+    "attempts": [
+     {
+      "minerId": "4338",
+      "slug": "xchain-lifi-chains",
+      "rank": 1,
+      "paidUsd": 0.01,
+      "receipt": "0xd6ccfce57c0bf782662c842ea11de3dd2a199594475de627bb050cf08628fefc",
+      "signal": "0x4cbb0cc3253435882a62b270a43520c7c8962887317ff876c65f120cb7c59a9c",
+      "checkFailure": "answer is about chains=[{\"chainType\":\"EVM\",\"coin\":\"ETH\",\"diamondAddress\":\"0x1231DEB, asked \"ethereum to arbitrum\"",
+      "consistent": null,
+      "summary": "",
+      "matches": null
+     },
+     {
+      "minerId": "4699",
+      "rank": 2,
+      "error": "expected a 402 challenge, got 503"
+     }
+    ]
+   }
+  ]
+ }
+}

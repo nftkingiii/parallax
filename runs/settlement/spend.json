@@ -1,0 +1,38 @@
+{
+ "totalCapUsd": 0.4,
+ "spentUsd": 0.04,
+ "entries": [
+  {
+   "at": "2026-12-05T18:38:39.124Z",
+   "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+   "minerId": "4338",
+   "usd": 0.01,
+   "receipt": "0x32703e57de2a55f7b537e0484c403c176f48710aa90437ec78573798347b5ea0",
+   "signal": "0x884e73901cd5bb3df9226df6309a163a9a4ab82d2899880a7c9bc71dc0df6cd9"
+  },
+  {
+   "at": "2026-12-05T18:38:59.630Z",
+   "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+   "minerId": "4338",
+   "usd": 0.01,
+   "receipt": "0xe9f55f3558538cf832723a99eef8f96e25a92ddbb1db0c8898432d67c5f4a8c0",
+   "signal": "0x7c222ea2b453bf84b12e0df113e829dc2e0d0654ef28098fa1d090f56ecbaedd"
+  },
+  {
+   "at": "2026-12-05T18:39:12.410Z",
+   "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+   "minerId": "4699",
+   "usd": 0.01,
+   "receipt": "0x59bf5b8d6cffcd69a5be60016529c132c13d0d20a823bfd71f738f0d8d669174",
+   "signal": "0xdb9345031bec756aa4794e1fad1c65ea3a805388c0b318023ca7b712a7a0857d"
+  },
+  {
+   "at": "2026-12-05T18:39:24.415Z",
+   "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+   "minerId": "4338",
+   "usd": 0.01,
+   "receipt": "0xd6ccfce57c0bf782662c842ea11de3dd2a199594475de627bb050cf08628fefc",
+   "signal": "0x4cbb0cc3253435882a62b270a43520c7c8962887317ff876c65f120cb7c59a9c"
+  }
+ ]
+}

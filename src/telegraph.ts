@@ -61,7 +61,7 @@ export function rankFor(intent: string, miners: any[]): Ranked[] {
 }
 
 export async function fetchMiners(http: Fetch = fetch): Promise<any[]> {
-  const r = await http(`${DEVNODE}/api/miners`, { signal: AbortSignal.timeout(120_000) });
+  const r = await http(`${DEVNODE}/api/miners`, { signal: AbortSignal.timeout(300_000) });
   if (!r.ok) throw new AskError(`miners list answered ${r.status}`, r.status);
   const j = (await r.json()) as any;
   return Array.isArray(j) ? j : (j.miners ?? j.data ?? []);

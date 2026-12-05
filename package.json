@@ -11,7 +11,10 @@
     "watch": "tsx src/cli.ts watch",
     "test": "tsx --test test/*.test.ts",
     "sla": "tsx src/assure.ts sla",
-    "claims": "tsx src/assure.ts claims claims/*.json"
+    "claims": "tsx src/assure.ts claims claims/*.json",
+    "settlement": "tsx src/settlement.ts run",
+    "validators": "tsx src/validators.ts watch",
+    "validators:report": "tsx src/validators.ts report"
   },
   "dependencies": {
     "tsx": "4.19.0",

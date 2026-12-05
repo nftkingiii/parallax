@@ -286,6 +286,32 @@ C7 and C8 are the same provider on two days: the claim stands or falls on the ev
 - **Illustrative contracts.** The targets, fee and credit schedule are examples. Public endpoints have no contract.
 - **Freshness measured against the median head.** An earlier version measured against the highest head. On 2026-12-03 at 14:27Z, 1rpc's head was read 10 s late, after its slow `eth_chainId` call. It appeared 60 Base blocks ahead and made the other five providers look stale. Lag is now measured against the round's median head, and the probe reads the head first. A test covers this round.
 
+## Cross-chain settlement (#54)
+
+`npm run settlement` (`src/settlement.ts`) does two things. First it prices a USDC transfer on three corridors at three sizes, through Across directly and through LI.FI's best route. Then it audits recent Across deposits on Ethereum, Base, Arbitrum and Optimism, reading every one back from public RPCs on both chains instead of trusting the bridge's own status. Full report: [`runs/settlement/report.md`](runs/settlement/report.md).
+
+**What a transfer costs (2026-12-05 18:18 UTC):**
+
+| Route | $100 | $10,000 | $250,000 |
+|---|---|---|---|
+| Across direct, Ethereum → Base | $0.012, ~1 s | $1.00, ~4 s | $25.00, ~15 min |
+| LI.FI best route, Ethereum → Base | $0.26 (Across) | $25.10 (CCTP + Celer, ~16 min) | $625.10 |
+| Across direct, Base → Arbitrum | $0.015 | $1.00 | $25.01 |
+| LI.FI best route, Base → Arbitrum | $0.25 (Polymer, ~18 min) | $25.00 | $625.00 |
+
+- Most of the LI.FI figure is LI.FI's own 0.25% fee, which it charges when the API is called without an integrator agreement: $24.93 of $25.10 at $10,000. On the same corridor Across direct cost $1.00, so the aggregator was about 25 times dearer.
+- In an earlier run the same hour, Across refused $250,000 on Ethereum → Arbitrum and Base → Arbitrum ("higher than available liquidity"); 20 minutes later it quoted both. Liquidity limits move, so a large transfer needs a fresh quote.
+
+**Did recent transfers settle? 36 deposits, by Across's own status label:**
+- **Filled, 20.** 16 verified on chain: the fill transaction succeeded on the destination chain and moved the promised amount to the recipient. That covers USDC transfers by their token log and WETH payouts made as native ETH, checked by the recipient's balance change at the fill block (for example 810,963,161,853,110,605 wei on Base). The other 4 carry a message for a handler contract, so the funds go to that contract first. They are flagged for review, not called failures. Fill time: median 2 s, p90 54 s, slowest 78 s.
+- **Refunded, 8.** 7 refunds verified: the input amount went back to the depositor on the origin chain. The other one (25824619) paid 7,904,909,089 against a 5,631,142,986 deposit, consistent with a batched refund. It is flagged, not explained.
+- **Expired, 8, with no refund transaction in Across's records.** Two expired 40 minutes before the run. Six (Base → Ethereum or Arbitrum) expired about **17 days** earlier. We did not prove on chain that no refund was ever paid: refunds are batched and can go to a separate refund address. "Expired 17 days ago with no refund on record" is what a desk would chase.
+
+**Telegraph:** `CROSS_CHAIN_STATE_VERIFY_GENERAL` takes a transaction reference and the chains, and answers `consistent` true or false. We asked it about two fills we had verified on chain and one expired deposit (a control that must come back false). Ranks 1 and 2, $0.04 test USDC, every answer put through the record check:
+- **Rank 1, miner 4338 (xchain-lifi-chains):** for all three it returned LI.FI's generic list of supported chains, not anything about the transfer asked. It failed the check each time.
+- **Rank 2, miner 4699:** two asks returned 503 before payment. The third answered `consistent: false` with no chains, for a transfer we had verified as settled (Optimism → Arbitrum). That is wrong, and it also failed the check.
+- **Result:** no trusted Telegraph answer on any of the three. For settlement status today, the on-chain read above is the evidence; Telegraph's top-ranked miners for this intent could not answer it.
+
 ## Honest limits
 
 - **Testnet Telegraph.** Answers are bought on the Telegraph devnode with Sepolia test USDC. The RPC side is mainnet.
@@ -318,6 +344,8 @@ C7 and C8 are the same provider on two days: the claim stands or falls on the ev
 - `src/telegraph.ts`: escrow ask, ranking, spec, signal and ledger. Adapted from Kiosk.
 - `src/check.ts`: the record check. Adapted from Kiosk's `judge`.
 - `src/investigate.ts`: what to buy and comparison with the RPC majority.
+- `src/settlement.ts`: bridge route quotes and on-chain settlement audit (#54).
+- `src/validators.ts`: validator reward and incident watcher and report (#45, #47).
 - `src/budget.ts`: caps.
 - `src/quarantine.ts`
 - `src/report.ts`
