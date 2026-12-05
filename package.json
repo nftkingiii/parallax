@@ -17,7 +17,7 @@
     "validators:report": "tsx src/validators.ts report"
   },
   "dependencies": {
-    "tsx": "4.19.0",
+    "tsx": "4.23.15",
     "viem": "2.21.0"
   }
 }
