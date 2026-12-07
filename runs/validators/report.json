@@ -1,0 +1,424 @@
+{
+ "span": "493931–493992 (62 epochs, 2026-12-05T18:23:20.909Z to 2026-12-06T00:49:30.279Z)",
+ "epochs": 62,
+ "votes": 406972,
+ "missedTarget": 1772,
+ "missedHead": 3581,
+ "idealGwei": 4868575669,
+ "actualGwei": 4835520828,
+ "price": {
+  "usd": 1398.6,
+  "source": "CoinGecko simple/price at 2026-12-06T03:41:27.839Z"
+ },
+ "lidoSmaApr": 3.0764285714285715,
+ "sampleApr": 2.080250367880785,
+ "worst": [
+  [
+   1586412,
+   {
+    "eb": 2032000000000,
+    "lost": 1462838,
+    "epochs": 11,
+    "head": 11,
+    "target": 0,
+    "source": 0
+   }
+  ],
+  [
+   804942,
+   {
+    "eb": 2043000000000,
+    "lost": 1072116,
+    "epochs": 8,
+    "head": 8,
+    "target": 0,
+    "source": 0
+   }
+  ],
+  [
+   44657,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   143837,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   267527,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   362147,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   485172,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   486882,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   492297,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   595847,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   610382,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   851872,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   914097,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   991712,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ],
+  [
+   1032752,
+   {
+    "eb": 32000000000,
+    "lost": 881335,
+    "epochs": 62,
+    "head": 62,
+    "target": 62,
+    "source": 62
+   }
+  ]
+ ],
+ "offline": [
+  11692,
+  44657,
+  143837,
+  267527,
+  362147,
+  394732,
+  485172,
+  486882,
+  492297,
+  595847,
+  610382,
+  786037,
+  851872,
+  914097,
+  991712,
+  1032752,
+  1285167,
+  1377792,
+  1716847,
+  2166387
+ ],
+ "missedProposals": [
+  {
+   "slot": 15805990,
+   "proposer": null,
+   "missed": true
+  },
+  {
+   "slot": 15806983,
+   "proposer": null,
+   "missed": true
+  },
+  {
+   "slot": 15807073,
+   "proposer": null,
+   "missed": true
+  },
+  {
+   "slot": 15807520,
+   "proposer": null,
+   "missed": true
+  }
+ ],
+ "blockRewardMedianGwei": 52534800,
+ "telegraph": [
+  {
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "params": {
+    "validator_index": 1586412
+   },
+   "why": "validator 1586412: among the sample's largest reward losses",
+   "rpc": {
+    "value": 2032000000000,
+    "unit": "gwei",
+    "basis": "beacon state head, https://ethereum-beacon-api.publicnode.com",
+    "tolerance": {
+     "kind": "abs",
+     "max": 1
+    }
+   },
+   "attempts": [
+    {
+     "minerId": "6220",
+     "slug": "verireceipt",
+     "rank": 1,
+     "score": 0.9952,
+     "epoch": 128,
+     "paidUsd": 0.01,
+     "receipt": "0x1236810a96601d107034701404958ee88cd95dda9cc5f879241649c2becee1b1",
+     "signal": "0xd2a70660c3d1cf42f7aa789a2a9f08ea9ef4c767756d9251741c219223af8aed",
+     "rail": "escrow",
+     "checkFailure": null,
+     "value": 2032000000000,
+     "agreesWithRpc": true,
+     "sidesWith": null,
+     "answer": {
+      "effective_balance": 2032000000000
+     },
+     "recordedResponse": "{\"activation_eligibility_epoch\":\"312865\",\"activation_epoch\":\"312892\",\"answer\":\"Validator 1586412 is active_ongoing, effective balance 2032000000000 gwei (2032 ETH), balance 2032958162714 gwei (2032.958162714 ETH), not slashed.\",\"answer_detail\":\"Validator 1586412 effective balance is 2032000000000 gwei (2032 ETH). Validator 1586412 is active_ongoing and has not been slashed; balance 2032.958162714 ETH, active since epoch 312892 (eligible from epoch 312865), no exit scheduled. Epoch 18446744073709551615 is the beacon far-future sentinel, not a scheduled date. Finalized beacon state verified by 3/4 sources agreed at state root 0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de; pubkey 0x95b9...706b. Attestation rewards were not obtained this call (no source answered inside the optional-read budget, the request had little time left, or two sources disagreed). Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized epochs of balance.\",\"balance\":\"2032958162714\",\"balance_unit\":\"gwei\",\"confidence\":1,\"effective_balance\":2032000000000,\"exit_epoch\":\"18446744073709551615\",\"finalized_state_root\":\"0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de\",\"performance_measured\":[\"status\",\"slashed\",\"activation and exit epochs\",\"balance\"],\"performance_not_measured\":\"Not measured: proposer duties and block pro…(2878 chars)"
+    }
+   ],
+   "outcome": "confirmed_rpc",
+   "verify": "https://devnode.telegraphprotocol.com/engine/v1/signal/0xd2a70660c3d1cf42f7aa789a2a9f08ea9ef4c767756d9251741c219223af8aed"
+  },
+  {
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "params": {
+    "validator_index": 804942
+   },
+   "why": "validator 804942: among the sample's largest reward losses",
+   "rpc": {
+    "value": 2043000000000,
+    "unit": "gwei",
+    "basis": "beacon state head, https://lodestar-mainnet.chainsafe.io",
+    "tolerance": {
+     "kind": "abs",
+     "max": 1
+    }
+   },
+   "attempts": [
+    {
+     "minerId": "6220",
+     "slug": "verireceipt",
+     "rank": 1,
+     "score": 0.9952,
+     "epoch": 128,
+     "paidUsd": 0.01,
+     "receipt": "0x27feea1f7aad7285bcac9e63463d8ecd31c1bce1fde8122e9cdd4e3cbc13198f",
+     "signal": "0x16dcd6dd5263459e3172e6d210a088e396a0bd4d37a905c6477a483f2646ace2",
+     "rail": "escrow",
+     "checkFailure": null,
+     "value": 2043000000000,
+     "agreesWithRpc": true,
+     "sidesWith": null,
+     "answer": {
+      "effective_balance": 2043000000000
+     },
+     "recordedResponse": "{\"activation_eligibility_epoch\":\"211361\",\"activation_epoch\":\"220958\",\"answer\":\"Validator 804942 is active_ongoing, effective balance 2043000000000 gwei (2043 ETH), balance 2043463879248 gwei (2043.463879248 ETH), not slashed.\",\"answer_detail\":\"Validator 804942 effective balance is 2043000000000 gwei (2043 ETH). Validator 804942 is active_ongoing and has not been slashed; balance 2043.463879248 ETH, active since epoch 220958 (eligible from epoch 211361), no exit scheduled. Epoch 18446744073709551615 is the beacon far-future sentinel, not a scheduled date. Finalized beacon state verified by 3/4 sources agreed at state root 0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de; pubkey 0x8eb2...0330. Attestation rewards were not obtained this call (no source answered inside the optional-read budget, the request had little time left, or two sources disagreed). Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized epochs of balance.\",\"balance\":\"2043463879248\",\"balance_unit\":\"gwei\",\"confidence\":1,\"effective_balance\":2043000000000,\"exit_epoch\":\"18446744073709551615\",\"finalized_state_root\":\"0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de\",\"performance_measured\":[\"status\",\"slashed\",\"activation and exit epochs\",\"balance\"],\"performance_not_measured\":\"Not measured: proposer duties and block propos…(2873 chars)"
+    }
+   ],
+   "outcome": "confirmed_rpc",
+   "verify": "https://devnode.telegraphprotocol.com/engine/v1/signal/0x16dcd6dd5263459e3172e6d210a088e396a0bd4d37a905c6477a483f2646ace2"
+  },
+  {
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "params": {
+    "validator_index": 44657
+   },
+   "why": "validator 44657: among the sample's largest reward losses",
+   "rpc": {
+    "value": 32000000000,
+    "unit": "gwei",
+    "basis": "beacon state head, https://lodestar-mainnet.chainsafe.io",
+    "tolerance": {
+     "kind": "abs",
+     "max": 1
+    }
+   },
+   "attempts": [
+    {
+     "minerId": "6220",
+     "slug": "verireceipt",
+     "rank": 1,
+     "score": 0.9952,
+     "epoch": 128,
+     "paidUsd": 0.01,
+     "receipt": "0x60a5ed35f1cad45df42f4b89db90f7c55afffdb138839bbb49a526905afad97f",
+     "signal": "0xb9e42621a18afe79de7a34b170e4c709aa0ea63cfcc24c38dc2a28bfa6be13c4",
+     "rail": "escrow",
+     "checkFailure": null,
+     "value": 32000000000,
+     "agreesWithRpc": true,
+     "sidesWith": null,
+     "answer": {
+      "effective_balance": 32000000000
+     },
+     "recordedResponse": "{\"activation_eligibility_epoch\":\"2722\",\"activation_epoch\":\"5943\",\"answer\":\"Validator 44657 is active_ongoing, effective balance 32000000000 gwei (32 ETH), balance 36983653123 gwei (36.983653123 ETH), not slashed.\",\"answer_detail\":\"Validator 44657 effective balance is 32000000000 gwei (32 ETH). Validator 44657 is active_ongoing and has not been slashed; balance 36.983653123 ETH, active since epoch 5943 (eligible from epoch 2722), no exit scheduled. Epoch 18446744073709551615 is the beacon far-future sentinel, not a scheduled date. Finalized beacon state verified by 3/4 sources agreed at state root 0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de; pubkey 0x928c...f457. Attestation rewards were not obtained this call (no source answered inside the optional-read budget, the request had little time left, or two sources disagreed). Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized epochs of balance.\",\"balance\":\"36983653123\",\"balance_unit\":\"gwei\",\"confidence\":1,\"effective_balance\":32000000000,\"exit_epoch\":\"18446744073709551615\",\"finalized_state_root\":\"0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de\",\"performance_measured\":[\"status\",\"slashed\",\"activation and exit epochs\",\"balance\"],\"performance_not_measured\":\"Not measured: proposer duties and block proposals (no keyless beacon source…(2842 chars)"
+    }
+   ],
+   "outcome": "confirmed_rpc",
+   "verify": "https://devnode.telegraphprotocol.com/engine/v1/signal/0xb9e42621a18afe79de7a34b170e4c709aa0ea63cfcc24c38dc2a28bfa6be13c4"
+  },
+  {
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "params": {
+    "validator_index": 1000
+   },
+   "why": "validator 1000: control: effective balance 0 ETH, not the default 32",
+   "rpc": {
+    "value": 0,
+    "unit": "gwei",
+    "basis": "beacon state head, https://lodestar-mainnet.chainsafe.io",
+    "tolerance": {
+     "kind": "abs",
+     "max": 1
+    }
+   },
+   "attempts": [
+    {
+     "minerId": "6220",
+     "slug": "verireceipt",
+     "rank": 1,
+     "score": 0.9952,
+     "epoch": 128,
+     "paidUsd": 0.01,
+     "receipt": "0x372c63d99d94311d2350d41f48f8b4762993ca050fd274ad5299f0646be6fd29",
+     "signal": "0xcbb55c591eddced885861e394f48e3661a7e2962ece2ddbbdc2f7ea6ec27e4aa",
+     "rail": "escrow",
+     "checkFailure": null,
+     "value": 0,
+     "agreesWithRpc": true,
+     "sidesWith": null,
+     "answer": {
+      "effective_balance": 0
+     },
+     "recordedResponse": "{\"activation_eligibility_epoch\":\"0\",\"activation_epoch\":\"0\",\"answer\":\"Validator 1000 is withdrawal_done, effective balance 0 gwei (0 ETH), balance 0 gwei (0 ETH), not slashed.\",\"answer_detail\":\"Validator 1000 effective balance is 0 gwei (0 ETH). Validator 1000 is withdrawal_done and has not been slashed; balance 0 ETH, active since epoch 0 (eligible from epoch 0), exit scheduled at epoch 200316, withdrawable epoch 200572. Finalized beacon state verified by 3/4 sources agreed at state root 0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de; pubkey 0xb18e...d3df. Validator 1000 is withdrawal_done, so no live performance exists for it; its last active epoch is 200315 and its exit epoch is 200316. Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized epochs of balance.\",\"balance\":\"0\",\"balance_unit\":\"gwei\",\"confidence\":1,\"effective_balance\":0,\"exit_epoch\":\"200316\",\"finalized_state_root\":\"0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de\",\"last_active_epoch\":\"200315\",\"performance_measured\":[\"status\",\"slashed\",\"activation and exit epochs\",\"balance\"],\"performance_not_measured\":\"Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized e…(2616 chars)"
+    }
+   ],
+   "outcome": "confirmed_rpc",
+   "verify": "https://devnode.telegraphprotocol.com/engine/v1/signal/0xcbb55c591eddced885861e394f48e3661a7e2962ece2ddbbdc2f7ea6ec27e4aa"
+  },
+  {
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "params": {
+    "validator_index": 0
+   },
+   "why": "validator 0: control: effective balance 34 ETH, not the default 32",
+   "rpc": {
+    "value": 34000000000,
+    "unit": "gwei",
+    "basis": "beacon state head, https://lodestar-mainnet.chainsafe.io",
+    "tolerance": {
+     "kind": "abs",
+     "max": 1
+    }
+   },
+   "attempts": [
+    {
+     "minerId": "6220",
+     "slug": "verireceipt",
+     "rank": 1,
+     "score": 0.9952,
+     "epoch": 128,
+     "paidUsd": 0.01,
+     "receipt": "0x14c2c65f4c6aedee9065f7b4b2c62e91bcfb13eee937b3e1890ab07e9f2f1a05",
+     "signal": "0x63925b9ea2d5b14642b5ebf1aaa65706d53ce8a6baa9aa04afec8109c9d3a28a",
+     "rail": "escrow",
+     "checkFailure": null,
+     "value": 34000000000,
+     "agreesWithRpc": true,
+     "sidesWith": null,
+     "answer": {
+      "effective_balance": 34000000000
+     },
+     "recordedResponse": "{\"activation_eligibility_epoch\":\"0\",\"activation_epoch\":\"0\",\"answer\":\"Validator 0 is active_ongoing, effective balance 34000000000 gwei (34 ETH), balance 34328581752 gwei (34.328581752 ETH), not slashed.\",\"answer_detail\":\"Validator 0 effective balance is 34000000000 gwei (34 ETH). Validator 0 is active_ongoing and has not been slashed; balance 34.328581752 ETH, active since epoch 0 (eligible from epoch 0), no exit scheduled. Epoch 18446744073709551615 is the beacon far-future sentinel, not a scheduled date. Finalized beacon state verified by 3/4 sources agreed at state root 0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de; pubkey 0x933a...8c95. Attestation rewards were not obtained this call (no source answered inside the optional-read budget, the request had little time left, or two sources disagreed). Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties; observed 403, 404 and 501), sync-committee duties, attestation inclusion delay, and any history beyond two finalized epochs of balance.\",\"balance\":\"34328581752\",\"balance_unit\":\"gwei\",\"confidence\":1,\"effective_balance\":34000000000,\"exit_epoch\":\"18446744073709551615\",\"finalized_state_root\":\"0x437fa26d7050f676a24b058335534b26d8cb6db0cf331701e54d8c7e9918e1de\",\"performance_measured\":[\"status\",\"slashed\",\"activation and exit epochs\",\"balance\"],\"performance_not_measured\":\"Not measured: proposer duties and block proposals (no keyless beacon source serves proposer duties;…(2810 chars)"
+    }
+   ],
+   "outcome": "confirmed_rpc",
+   "verify": "https://devnode.telegraphprotocol.com/engine/v1/signal/0x63925b9ea2d5b14642b5ebf1aaa65706d53ce8a6baa9aa04afec8109c9d3a28a"
+  }
+ ]
+}

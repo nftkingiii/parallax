@@ -1,0 +1,46 @@
+{
+ "totalCapUsd": 0.4,
+ "spentUsd": 0.05,
+ "entries": [
+  {
+   "at": "2026-12-06T03:42:06.670Z",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "minerId": "6220",
+   "usd": 0.01,
+   "receipt": "0x1236810a96601d107034701404958ee88cd95dda9cc5f879241649c2becee1b1",
+   "signal": "0xd2a70660c3d1cf42f7aa789a2a9f08ea9ef4c767756d9251741c219223af8aed"
+  },
+  {
+   "at": "2026-12-06T03:42:14.174Z",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "minerId": "6220",
+   "usd": 0.01,
+   "receipt": "0x27feea1f7aad7285bcac9e63463d8ecd31c1bce1fde8122e9cdd4e3cbc13198f",
+   "signal": "0x16dcd6dd5263459e3172e6d210a088e396a0bd4d37a905c6477a483f2646ace2"
+  },
+  {
+   "at": "2026-12-06T03:42:21.853Z",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "minerId": "6220",
+   "usd": 0.01,
+   "receipt": "0x60a5ed35f1cad45df42f4b89db90f7c55afffdb138839bbb49a526905afad97f",
+   "signal": "0xb9e42621a18afe79de7a34b170e4c709aa0ea63cfcc24c38dc2a28bfa6be13c4"
+  },
+  {
+   "at": "2026-12-06T03:42:29.400Z",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "minerId": "6220",
+   "usd": 0.01,
+   "receipt": "0x372c63d99d94311d2350d41f48f8b4762993ca050fd274ad5299f0646be6fd29",
+   "signal": "0xcbb55c591eddced885861e394f48e3661a7e2962ece2ddbbdc2f7ea6ec27e4aa"
+  },
+  {
+   "at": "2026-12-06T03:42:37.592Z",
+   "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+   "minerId": "6220",
+   "usd": 0.01,
+   "receipt": "0x14c2c65f4c6aedee9065f7b4b2c62e91bcfb13eee937b3e1890ab07e9f2f1a05",
+   "signal": "0x63925b9ea2d5b14642b5ebf1aaa65706d53ce8a6baa9aa04afec8109c9d3a28a"
+  }
+ ]
+}

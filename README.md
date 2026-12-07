@@ -4,6 +4,8 @@ Parallax keeps checking the public blockchain RPC endpoints that institutional a
 
 Telegraph commercial use case #49: Institutional Blockchain Infrastructure Assurance (P2P.org).
 
+Walkthrough video (2:50): https://youtu.be/Q5-n41i4BBk
+
 **Who it is for:** custodians, exchanges and institutional apps. They settle deposits, show balances and sign transactions based on what one RPC endpoint tells them. A stale head, a forked or wrong block hash, or an HTML page where JSON should be can turn into a missed deposit or a wrong balance. Parallax shows which endpoint is wrong, when, and the evidence for it.
 
 ## What one round does
@@ -285,6 +287,24 @@ C7 and C8 are the same provider on two days: the claim stands or falls on the ev
 - **Rate limits count as downtime** at our low request rate. A paid contract would normally exclude requests above the plan's quota.
 - **Illustrative contracts.** The targets, fee and credit schedule are examples. Public endpoints have no contract.
 - **Freshness measured against the median head.** An earlier version measured against the highest head. On 2026-12-03 at 14:27Z, 1rpc's head was read 10 s late, after its slow `eth_chainId` call. It appeared 60 Base blocks ahead and made the other five providers look stale. Lag is now measured against the round's median head, and the probe reads the head first. A test covers this round.
+
+## Validator rewards and incidents (#45, #47)
+
+`npm run validators` (`src/validators.ts watch`) records every epoch as it finalizes, because public beacon nodes keep reward data for only the last epoch or two. For a fixed sample of active validators spread across the index range, it stores each one's ideal and actual attestation reward, so every missed or late vote has an exact cost in gwei. It also reads every proposer slot of the epoch, network-wide, for missed blocks. `npm run validators:report` turns the records into [`runs/validators/report.md`](runs/validators/report.md). With `--buy` it also asks Telegraph about the worst validators and two controls.
+
+**Run:** 62 epochs, 2026-12-05 18:23 to 2026-12-06 00:49 UTC (about 6.6 h). About 6,564 active validators, from ChainSafe's public Lodestar beacon API, no key.
+
+- **Attestations:**
+  - 406,972 duties observed;
+  - 1,772 missed target votes (0.44%) and 3,581 missed or late head votes (0.88%);
+  - 0.0331 ETH lost against the ideal, about $46 at $1,399 (0.68% of the ideal).
+- **Incidents:**
+  - **20 validators missed every target vote for the whole 6.6 hours**, so they were offline. At that rate each loses about 1.17 ETH a year, about $1,635.
+  - The largest single losses came from two consolidated validators (2,032 and 2,043 ETH effective balance). They only had late head votes, but at that balance each one costs about 64 times more than on a 32 ETH validator.
+- **Missed blocks, network-wide:** 4 of 1,984 proposer slots (0.20%). The median consensus-layer reward of 306 proposed blocks sampled at the head was 0.0525 ETH (about $73), so that is the estimated loss per missed block, before execution tips and MEV. The proposers of the missed slots are unknown, because the public nodes refused the proposer-duties endpoint.
+- **APR:** the sample's attestation-only APR over the window was 2.08%. Lido reports a 3.08% 7-day SMA, but that includes execution rewards and proposals, net of its fee, so the two are not compared one for one.
+
+**Telegraph check (`--buy`, $0.05 test USDC):** `VALIDATOR_PERFORMANCE_VERIFY_GENERAL` answers a validator's effective balance. We asked it about the three validators with the largest losses and two controls a miner can't get right by assuming 32 ETH: validator 1000, exited, with 0 ETH, and validator 0, with 34 ETH. Rank-1 miner 6220 (verireceipt) passed the record check and matched the beacon state exactly on all five.
 
 ## Cross-chain settlement (#54)
 
